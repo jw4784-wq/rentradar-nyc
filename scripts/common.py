@@ -12,6 +12,11 @@ import requests
 
 DATA = os.environ.get("RENTRADAR_DATA", os.path.join(os.path.dirname(__file__), "..", "data"))
 APP = os.environ.get("RENTRADAR_APP", os.path.join(os.path.dirname(__file__), "..", "app"))
+
+# Safety check for Colab: if DATA points into Google Drive but Drive is not mounted, stop here.
+# Creating the folder anyway would put an empty local folder at /content/drive and block mounting.
+if DATA.startswith("/content/drive") and not os.path.ismount("/content/drive"):
+    raise SystemExit("Google Drive is not mounted. Run drive.mount('/content/drive') first.")
 os.makedirs(DATA, exist_ok=True)
 
 # Socrata timestamps look like 2024-12-21T08:15:00.000
