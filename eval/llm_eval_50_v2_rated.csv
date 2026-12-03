@@ -1,0 +1,449 @@
+bbl,address,verdict,facts,report,seconds,rating,invented_info,notes,error_type
+4001900010,43-39 39 PLACE,Not recommended,"43-39 39 PLACE, Queens: 42 residential units, built about 95 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 3 in 2023-24, 2 in 2024-25.
+Open HPD violations: 1 hazardous (Class C) and 5 Class B.
+Violations since 2022 took a median of 221 days to close.
+HPD housing-court cases since 2019: 2; most recent: Tenant Action/Harrassment opened 2021-08-16 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 92% of NYC buildings (High); hazardous-violation risk is higher than 86% (Elevated).
+In Queens, asking rents are usually lowest in January and highest in June, about 6.6% apart.","Our verdict: Not recommended. The building faces significant risks, particularly with heat issues, which are higher than 92% of NYC buildings, and hazardous-violation risks, which are higher than 86% of NYC buildings. Given the median closure time of violations is 221 days, you might experience prolonged issues that could affect your comfort and safety.
+
+The building has a history of open violations, including a hazardous Class C violation and several Class B violations, which typically take a long time to resolve. Additionally, the model forecast suggests a high risk of heat complaints this winter. Considering the rent-timing fact, you might find the asking rents are highest in June and lowest in January, but the current winter risk could impact your living conditions.
+
+What specific measures has the landlord taken to address the heat and hazardous-violation risks?",22.8,Partly correct,No,"Accurate, but omits the 2 housing-court cases.",omission
+2023780034,429 EAST 156 STREET,Consider with caution,"429 EAST 156 STREET, Bronx: 63 residential units, built about 16 years ago.
+Heat/hot-water complaints to 311: 3 in winter 2022-23, 0 in 2023-24, 2 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 108 days to close.
+HPD housing-court cases since 2019: 1; most recent: Tenant Action/Harrassment opened 2020-01-13 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 94% of NYC buildings (High); hazardous-violation risk is higher than 94% (High).
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Consider with caution. The building has a history of heat-related complaints, which is concerning given the model forecast for winter 2025-26 predicting a higher-than-usual risk. Additionally, the risk of hazardous violations is also higher than 94% of NYC buildings, indicating potential safety concerns.
+
+The building has had a single HPD housing-court case since 2019, which has since been closed, but the model forecast suggests a higher risk this winter. You might want to ask the landlord about the building's recent maintenance history and any plans to address the forecasted risks.",3.9,Correct,No,,
+3076110054,2400 NOSTRAND AVENUE,Not recommended,"2400 NOSTRAND AVENUE, Brooklyn: 133 residential units, built about 69 years ago.
+Heat/hot-water complaints to 311: 18 in winter 2022-23, 13 in 2023-24, 5 in 2024-25.
+Open HPD violations: 4 hazardous (Class C) and 11 Class B.
+Violations since 2022 took a median of 321 days to close.
+HPD housing-court cases since 2019: 7; most recent: Tenant Action opened 2026-07-09 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 98% of NYC buildings (High); hazardous-violation risk is higher than 98% (High).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which are taking an unusually long time to resolve—median of 321 days. Additionally, the risk of heat-related complaints is higher than 98% of NYC buildings, and the same goes for hazardous-violation risk. The city has also taken the owner to housing court since 2023, indicating ongoing issues. 
+
+Given these factors, you might want to ask the landlord about the specific measures they are taking to address the open violations and ensure your safety during the winter months.",3.7,Partly correct,Yes,Says repairs take an 'unusually long' time; no fact compares repair time.,invented comparison
+2044330123,2542A WHITE PLAINS ROAD,Not recommended,"2542A WHITE PLAINS ROAD, Bronx: 6 residential units, built about 16 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 1 in 2023-24, 2 in 2024-25.
+Heat complaints have risen three winters in a row.
+Open HPD violations: 7 hazardous (Class C) and 24 Class B.
+Violations since 2022 took a median of 140 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 90% of NYC buildings (High); hazardous-violation risk is higher than 92% (High).
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which could pose significant risks, especially during winter. The heat risk is higher than 90% of NYC buildings, and the typical time to resolve violations is 140 days, which is a long wait. The building's complaint history, while not as dire as some, shows a trend of increasing heat complaints over the past three winters, and the median time to close violations is quite high.
+
+Given these conditions, you might want to ask the landlord about the specific measures they have in place to ensure heat and safety during the winter months.",3.9,Partly correct,Yes,'not as dire as some' compares to other buildings; not in facts.,invented comparison
+2024610022,917 SHERIDAN AVENUE,Not recommended,"917 SHERIDAN AVENUE, Bronx: 92 residential units, built about 84 years ago.
+Heat/hot-water complaints to 311: 1 in winter 2022-23, 1 in 2023-24, 11 in 2024-25.
+Open HPD violations: 20 hazardous (Class C) and 10 Class B.
+Violations since 2022 took a median of 122 days to close.
+HPD housing-court cases since 2019: 1; most recent: Tenant Action/Harrassment opened 2023-04-18 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 96% of NYC buildings (High); hazardous-violation risk is higher than 97% (High).
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which are taking an average of 122 days to resolve, higher than 97% of NYC buildings. Additionally, the risk of heat-related complaints is forecasted to be higher than 96% of NYC buildings, which could be a significant issue during winter. Given the building's history and the current risk levels, you might want to ask the landlord about the specific measures they are taking to address these issues and ensure your safety and comfort.",3.5,Partly correct,Yes,Attaches 'higher than 97%' (forecast) to the 122-day repair time; calls the median an average.,misattributed number
+2024630001,1170 WALTON AVENUE,Not recommended,"1170 WALTON AVENUE, Bronx: 56 residential units, built about 102 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 2 in 2024-25.
+Open HPD violations: 6 hazardous (Class C) and 8 Class B.
+Violations since 2022 took a median of 116 days to close.
+HPD housing-court cases since 2019: 6; most recent: Tenant Action opened 2026-08-17 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 94% of NYC buildings (High); hazardous-violation risk is higher than 97% (High).
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous violations, which could pose significant safety risks. Additionally, the risk of heat-related complaints is higher than 94% of NYC buildings, and the risk of hazardous violations is higher than 97% of NYC buildings. The city has also taken the owner to housing court since 2023, indicating ongoing issues.
+
+Given these facts, you might want to ask the landlord about the specific measures they are taking to address the open violations and ensure safety during the winter months.",3.5,Correct,No,,
+3039780036,553 GLENMORE AVENUE,Not recommended,"553 GLENMORE AVENUE, Brooklyn: 6 residential units, built about 99 years ago.
+Heat/hot-water complaints to 311: 8 in winter 2022-23, 1 in 2023-24, 3 in 2024-25.
+Open HPD violations: 5 hazardous (Class C) and 25 Class B.
+Violations since 2022 took a median of 124 days to close.
+HPD housing-court cases since 2019: 2; most recent: Tenant Action opened 2025-07-23 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 92% of NYC buildings (High); hazardous-violation risk is higher than 93% (High).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which can pose significant safety risks. Additionally, the risk of heat-related complaints is higher than 92% of NYC buildings, and the typical time to resolve violations is 124 days, which is a long wait. The city has also taken the owner to housing court since 2023, indicating ongoing issues.
+
+Given these facts, you might want to ask the landlord about the specific measures they are taking to address the open violations and ensure your safety and comfort, especially during winter.",3.8,Correct,No,,
+1017530042,62 EAST 129 STREET,Not recommended,"62 EAST 129 STREET, Manhattan: 25 residential units, built about 104 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 2 in 2023-24, 7 in 2024-25.
+Heat complaints have risen three winters in a row.
+Open HPD violations: 0 hazardous (Class C) and 5 Class B.
+Violations since 2022 took a median of 789 days to close.
+HPD housing-court cases since 2019: 1; most recent: Tenant Action opened 2026-05-22 (status: PENDING).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 94% of NYC buildings (High); hazardous-violation risk is higher than 94% (High).
+In Manhattan, asking rents are usually lowest in January and highest in September, about 2.6% apart.","Our verdict: Not recommended. The building faces a significant risk of heat-related issues, which is higher than 94% of NYC buildings, and the hazardous-violation risk is also higher than 94%. Given that heat complaints have increased three consecutive winters, and violations typically take over two years to resolve, you might experience prolonged issues. Additionally, the city has taken the owner to housing court since 2023, indicating ongoing problems.
+
+Considering the building's complaint history, open violations, and the pending housing-court case, you might want to ask the landlord about the specific measures they are taking to address these issues and ensure a safe and comfortable living environment.",4.3,Correct,No,789 days correctly described as over two years.,
+1020970020,615 WEST 150 STREET,Consider with caution,"615 WEST 150 STREET, Manhattan: 62 residential units, built about 107 years ago.
+Heat/hot-water complaints to 311: 1 in winter 2022-23, 20 in 2023-24, 12 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 11 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 97% of NYC buildings (High); hazardous-violation risk is higher than 91% (High).
+In Manhattan, asking rents are usually lowest in January and highest in September, about 2.6% apart.","Our verdict: Consider with caution. The building has a history of heat-related complaints, with a significant increase in the last winter season, which aligns with the model forecast indicating a higher risk compared to 97% of NYC buildings. Additionally, the risk of hazardous violations is higher than 91% of NYC buildings, suggesting potential safety concerns. While there are no current open violations, the building's past performance and the forecast for the upcoming winter are cause for concern.
+
+Given the building's history and the forecast, you might want to ask the landlord about the building's specific plans for addressing heat issues and maintaining safety standards, especially as winter approaches.",4.2,Partly correct,Yes,Says complaints rose last winter; they fell from 20 to 12.,factual error
+3014760032,1301 EAST NEW YORK AVENUE,Not recommended,"1301 EAST NEW YORK AVENUE, Brooklyn: 12 residential units, built about 114 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 1 in 2023-24, 29 in 2024-25.
+Heat complaints have risen three winters in a row.
+Open HPD violations: 5 hazardous (Class C) and 11 Class B.
+Violations since 2022 took a median of 89 days to close.
+HPD housing-court cases since 2019: 3; most recent: Heat and Hot Water opened 2025-01-22 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 95% of NYC buildings (High); hazardous-violation risk is higher than 95% (High).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building has a concerning history with 5 hazardous (Class C) violations still open, indicating ongoing issues that could pose risks to your safety and comfort. Additionally, the risk of heat-related complaints is higher than 95% of NYC buildings, which could be a significant concern during winter months. The city has also taken the owner to housing court since 2023, suggesting ongoing legal issues that might affect your living conditions.
+
+Given the building's complaint history and the high risk of violations, you might want to ask the landlord about the specific measures they are taking to address these issues and ensure your safety and comfort.",4.4,Correct,No,,
+2032630145,135 WEST 238 STREET,Not recommended,"135 WEST 238 STREET, Bronx: 66 residential units, built about 96 years ago.
+Heat/hot-water complaints to 311: 14 in winter 2022-23, 7 in 2023-24, 14 in 2024-25.
+Open HPD violations: 19 hazardous (Class C) and 1 Class B.
+Violations since 2022 took a median of 279 days to close.
+HPD housing-court cases since 2019: 2; most recent: Tenant Action/Harrassment opened 2023-04-20 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 98% of NYC buildings (High); hazardous-violation risk is higher than 95% (High).
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which are taking an average of 279 days to resolve, higher than 95% of NYC buildings. Additionally, the risk of heat-related complaints is higher than 98% of NYC buildings, posing a significant risk during winter. Given the history of violations and the city's involvement in housing court since 2023, you might want to ask the landlord about the specific measures they are taking to address these issues and ensure compliance.",3.9,Partly correct,Yes,Attaches 'higher than 95%' (forecast) to the 279-day repair time.,misattributed number
+3081440020,945 EAST 94 STREET,Not recommended,"945 EAST 94 STREET, Brooklyn: 40 residential units, built about 95 years ago.
+Heat/hot-water complaints to 311: 3 in winter 2022-23, 3 in 2023-24, 5 in 2024-25.
+Open HPD violations: 33 hazardous (Class C) and 15 Class B.
+Violations since 2022 took a median of 408 days to close.
+HPD housing-court cases since 2019: 4; most recent: Tenant Action opened 2026-03-20 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 96% of NYC buildings (High); hazardous-violation risk is higher than 97% (High).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations—33 to be exact—which is higher than 97% of NYC buildings. Given that these violations typically take 408 days to close, you might face a prolonged period of potential safety issues. Additionally, the risk of heat-related complaints is higher than 96% of NYC buildings, which could be a significant concern during winter. 
+
+The building also has a history of housing-court cases, with the city taking the owner to court since 2023. Considering the model forecast for winter 2025-26, heat complaints are expected to be higher than 96% of NYC buildings. 
+
+What specific measures has the landlord put in place to address the open violations and ensure safety during the winter months?",5.9,Partly correct,Yes,Says the 33 open Class C violations are 'higher than 97%' of buildings; 97% is the forecast.,misattributed number
+2042740064,1960 WILLIAMSBRIDGE ROAD,Not recommended,"1960 WILLIAMSBRIDGE ROAD, Bronx: 60 residential units, built about 63 years ago.
+Heat/hot-water complaints to 311: 8 in winter 2022-23, 6 in 2023-24, 10 in 2024-25.
+Open HPD violations: 3 hazardous (Class C) and 12 Class B.
+Violations since 2022 took a median of 76 days to close.
+HPD housing-court cases since 2019: 2; most recent: Tenant Action/Harrassment opened 2025-11-18 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 98% of NYC buildings (High); hazardous-violation risk is higher than 93% (High).
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which can pose significant safety risks. Additionally, the risk of heat-related complaints is higher than 98% of NYC buildings, indicating potential issues during winter. The city has also taken legal action against the owner for housing violations since 2023, suggesting ongoing problems.
+
+Given the building's complaint history and open violations, you might want to ask the landlord about the specific measures they are taking to address the hazardous violations and ensure safe heating during the winter months.",4.1,Correct,No,,
+3053720041,556 EAST 4 STREET,Not recommended,"556 EAST 4 STREET, Brooklyn: 23 residential units, built about 103 years ago.
+Heat/hot-water complaints to 311: 2 in winter 2022-23, 2 in 2023-24, 1 in 2024-25.
+Open HPD violations: 3 hazardous (Class C) and 2 Class B.
+Violations since 2022 took a median of 76 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 91% of NYC buildings (High); hazardous-violation risk is higher than 87% (Elevated).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building has three hazardous (Class C) violations that remain open, indicating ongoing issues that could pose a risk to your safety and comfort. Additionally, the risk of heat-related complaints is higher than 91% of NYC buildings, which could be a significant concern during the winter months. You might want to ask the landlord about the building's recent maintenance history and any plans to address the open violations to ensure a safer and more comfortable living environment.",3.4,Correct,No,,
+1010390013,347 WEST 48 STREET,Not recommended,"347 WEST 48 STREET, Manhattan: 19 residential units, built about 104 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 12 in 2024-25.
+Open HPD violations: 6 hazardous (Class C) and 25 Class B.
+Violations since 2022 took a median of 121 days to close.
+HPD housing-court cases since 2019: 1; most recent: Tenant Action/Harrassment opened 2025-03-10 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 96% of NYC buildings (High); hazardous-violation risk is higher than 97% (High).
+In Manhattan, asking rents are usually lowest in January and highest in September, about 2.6% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which are taking an average of 121 days to resolve, higher than 97% of NYC buildings. Additionally, the risk of heat-related complaints is forecasted to be higher than 96% of NYC buildings for the upcoming winter. Given these factors, the building may not provide a stable or comfortable living environment.
+
+The building has a history of open violations and has been taken to housing court since 2023. You might want to ask the landlord about the specific measures they are taking to address the open hazardous violations and ensure compliance with city regulations.",4.7,Partly correct,Yes,Attaches 'higher than 97%' (forecast) to the 121-day repair time.,misattributed number
+3045970070,43 EAST 94 STREET,Not recommended,"43 EAST 94 STREET, Brooklyn: 82 residential units, built about 66 years ago.
+Heat/hot-water complaints to 311: 29 in winter 2022-23, 49 in 2023-24, 16 in 2024-25.
+Open HPD violations: 21 hazardous (Class C) and 21 Class B.
+Violations since 2022 took a median of 115 days to close.
+HPD housing-court cases since 2019: 6; most recent: Tenant Action opened 2025-07-30 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 99% of NYC buildings (High); hazardous-violation risk is higher than 99% (High).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous violations, including 21 Class C violations, which are particularly alarming. Additionally, the risk of heat-related issues is higher than 99% of NYC buildings, posing a significant threat during winter months. The frequent complaints to 311 and the city's involvement in housing court cases since 2023 further highlight ongoing issues.
+
+Given these facts, you might want to ask the landlord about the specific measures they are taking to address the open violations and ensure compliance with safety regulations.",3.9,Correct,No,,
+3007850037,4902 7 AVENUE,Not recommended,"4902 7 AVENUE, Brooklyn: 27 residential units, built about 99 years ago.
+Heat/hot-water complaints to 311: 1 in winter 2022-23, 1 in 2023-24, 10 in 2024-25.
+Open HPD violations: 6 hazardous (Class C) and 14 Class B.
+Violations since 2022 took a median of 115 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 95% of NYC buildings (High); hazardous-violation risk is higher than 97% (High).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which could pose significant risks to your safety and comfort. Additionally, the risk of heat-related complaints is higher than 95% of NYC buildings, indicating potential issues during winter. You might want to ask the landlord about the specific measures taken to address these risks and ensure a safe and comfortable living environment.",2.8,Correct,No,,
+2028160045,1355 MORRIS AVENUE,Not recommended,"1355 MORRIS AVENUE, Bronx: 45 residential units, built about 100 years ago.
+Heat/hot-water complaints to 311: 5 in winter 2022-23, 2 in 2023-24, 13 in 2024-25.
+Open HPD violations: 9 hazardous (Class C) and 3 Class B.
+Violations since 2022 took a median of 127 days to close.
+HPD housing-court cases since 2019: 3; most recent: Access Warrant - lead opened 2024-07-09 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 98% of NYC buildings (High); hazardous-violation risk is higher than 98% (High).
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which are taking an average of 127 days to resolve, higher than 98% of NYC buildings. Additionally, the risk of heat-related issues is forecasted to be higher than 98% of NYC buildings for the upcoming winter. Given the building's history of complaints and violations, you might experience frequent disruptions.
+
+Have you asked the landlord about the specific measures they are taking to address the open violations and ensure compliance with safety standards?",3.8,Partly correct,Yes,Attaches 'higher than 98%' (forecast) to the 127-day repair time.,misattributed number
+4050427505,133-17 SANFORD AVENUE,Consider with caution,"133-17 SANFORD AVENUE, Queens: 85 residential units, built about 61 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 5 in 2023-24, 10 in 2024-25.
+Heat complaints have risen three winters in a row.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 84 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 96% of NYC buildings (High); hazardous-violation risk is higher than 95% (High).
+In Queens, asking rents are usually lowest in January and highest in June, about 6.6% apart.","Our verdict: Consider with caution. The building has a rising trend in heat complaints, with 10 in the most recent winter, and the model forecast predicts a higher risk of heat issues compared to 96% of NYC buildings. While there are no current open violations, the historical risk of hazardous violations is higher than 95% of buildings, which is concerning. 
+
+Given the building's history and the forecast, you might want to ask the landlord about their plans for addressing potential heat issues and any measures they have in place to ensure safety during winter months.",3.8,Partly correct,Yes,Calls the hazard forecast a 'historical risk'.,forecast called history
+1020750023,505 WEST 143 STREET,Consider with caution,"505 WEST 143 STREET, Manhattan: 31 residential units, built about 104 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 10 in 2024-25.
+Open HPD violations: 2 hazardous (Class C) and 14 Class B.
+Violations since 2022 took a median of 111 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 95% of NYC buildings (High); hazardous-violation risk is higher than 86% (Elevated).
+In Manhattan, asking rents are usually lowest in January and highest in September, about 2.6% apart.","Our verdict: Consider with caution. The building has a history of heat-related complaints, with 10 complaints in the 2024-25 winter season, placing it higher than 95% of NYC buildings in terms of heat-complaint risk. Additionally, the building has a significant number of open hazardous violations, 16 in total, which is higher than 86% of NYC buildings. While there have been no recent housing-court cases, the median time to close violations is 111 days, indicating potential ongoing issues.
+
+Given these conditions, you might want to ask the landlord about the building's maintenance plans for the upcoming winter season, specifically how they will address the higher risk of heat-related complaints and hazardous violations.",4.8,Wrong,Yes,Counts 16 hazardous violations; only 2 are Class C (14 are Class B). Ties the count to the 86% forecast.,factual error
+3013330006,556 LEFFERTS AVENUE,Not recommended,"556 LEFFERTS AVENUE, Brooklyn: 54 residential units, built about 86 years ago.
+Heat/hot-water complaints to 311: 7 in winter 2022-23, 6 in 2023-24, 13 in 2024-25.
+Open HPD violations: 24 hazardous (Class C) and 9 Class B.
+Violations since 2022 took a median of 98 days to close.
+HPD housing-court cases since 2019: 2; most recent: Tenant Action opened 2019-06-17 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 98% of NYC buildings (High); hazardous-violation risk is higher than 95% (High).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which could pose significant safety risks. Additionally, the risk of heat-related complaints is higher than 98% of NYC buildings, indicating potential issues with heating systems. You might want to ask the landlord about the specific measures taken to address these risks and ensure a safe and comfortable living environment.",2.7,Partly correct,No,Omits the 2 housing-court cases.,omission
+2026150001,605 EAST 168 STREET,Not recommended,"605 EAST 168 STREET, Bronx: 13 residential units, built about 114 years ago.
+Heat/hot-water complaints to 311: 3 in winter 2022-23, 2 in 2023-24, 13 in 2024-25.
+Open HPD violations: 1 hazardous (Class C) and 6 Class B.
+Violations since 2022 took a median of 112 days to close.
+HPD housing-court cases since 2019: 4; most recent: Heat and Hot Water opened 2024-11-22 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 96% of NYC buildings (High); hazardous-violation risk is higher than 96% (High).
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Not recommended. The building faces significant risks, with heat complaints and hazardous violations higher than 96% of NYC buildings, indicating potential safety and comfort issues. Additionally, the city has taken the owner to housing court since 2023, suggesting ongoing problems that may affect your living conditions.
+
+Considering the high risk of heat complaints and hazardous violations, you might want to ask the landlord about the building's recent maintenance history and any plans to address these issues before signing a lease.",3.3,Correct,No,,
+1016210066,10 EAST 116 STREET,Not recommended,"10 EAST 116 STREET, Manhattan: 10 residential units, built about 114 years ago.
+Heat/hot-water complaints to 311: 4 in winter 2022-23, 1 in 2023-24, 0 in 2024-25.
+Open HPD violations: 21 hazardous (Class C) and 64 Class B.
+Violations since 2022 took a median of 97 days to close.
+HPD housing-court cases since 2019: 6; most recent: Tenant Action/Harrassment opened 2026-06-05 (status: PENDING).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 92% of NYC buildings (High); hazardous-violation risk is higher than 95% (High).
+In Manhattan, asking rents are usually lowest in January and highest in September, about 2.6% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which could pose significant safety risks. Additionally, the risk of heat-related complaints is higher than 92% of NYC buildings, and the risk of hazardous violations is higher than 95% of NYC buildings. The city has also taken the owner to housing court since 2023, indicating ongoing issues.
+
+Given these facts, you might want to ask the landlord about the specific measures they are taking to address the open violations and ensure your safety during the winter months.",3.8,Correct,No,,
+3019820077,29 PUTNAM AVENUE,Not recommended,"29 PUTNAM AVENUE, Brooklyn: 20 residential units, built about 124 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 4 in 2023-24, 10 in 2024-25.
+Heat complaints have risen three winters in a row.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 212 days to close.
+HPD housing-court cases since 2019: 1; most recent: Access Warrant - lead opened 2025-06-17 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 96% of NYC buildings (High); hazardous-violation risk is higher than 96% (High).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The risk of heat-related issues is higher than 96% of NYC buildings, and the hazardous-violation risk is similarly high. Given the rising heat complaints over three consecutive winters, it seems the building may struggle to maintain adequate heating, especially as the model forecast suggests this risk will remain high. The lengthy time it takes to close violations—212 days—indicates potential ongoing issues that could affect your comfort and safety. Have you considered asking the landlord about their plans to address these risks and ensure compliance with safety regulations?",3.7,Partly correct,No,Omits the 2025 housing-court case.,omission
+1021790168,180 PINEHURST AVENUE,Consider with caution,"180 PINEHURST AVENUE, Manhattan: 10 residential units, built about 97 years ago.
+Heat/hot-water complaints to 311: 3 in winter 2022-23, 4 in 2023-24, 5 in 2024-25.
+Heat complaints have risen three winters in a row.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 85 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 94% of NYC buildings (High); hazardous-violation risk is higher than 89% (Elevated).
+In Manhattan, asking rents are usually lowest in January and highest in September, about 2.6% apart.","Our verdict: Consider with caution. The building has a history of increasing heat complaints, with three consecutive winters seeing higher-than-average issues. While there are no current open violations, the model forecast suggests a high risk of heat-related complaints this upcoming winter, placing the building in the top 6% of NYC buildings for such risks. Additionally, the hazardous-violation risk is elevated, higher than 89% of NYC buildings.
+
+Given these factors, you might want to ask the landlord about the building's maintenance plans for the upcoming winter to ensure you are prepared for any potential issues.",3.7,Partly correct,Yes,Says winters saw 'higher-than-average' issues; no average in facts.,invented comparison
+1015527501,1724 2 AVENUE,Recommended,"1724 2 AVENUE, Manhattan: 26 residential units, built about 114 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 64% of NYC buildings (Typical); hazardous-violation risk is higher than 62% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Manhattan, asking rents are usually lowest in January and highest in September, about 2.6% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has a solid track record with no heat/hot-water complaints or open violations. The lack of records can indicate either good conditions or under-reporting, which is reassuring. However, keep in mind that the model forecast suggests a higher risk of heat complaints in the upcoming winter compared to most NYC buildings.
+
+What is the asking rent like for this building, and how does it compare to the typical seasonal fluctuations in Manhattan?",3.5,Partly correct,No,Warns of 'higher risk than most' for a Typical (64th percentile) building; calls under-reporting 'reassuring'.,misleading framing
+4011640066,32-55 68 STREET,Recommended,"32-55 68 STREET, Queens: 3 residential units, built about 64 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 0% of NYC buildings (Typical); hazardous-violation risk is higher than 0% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Queens, asking rents are usually lowest in January and highest in June, about 6.6% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has no recent complaints or violations. The absence of heat/hot-water issues in the past three winters is a positive sign. Given the few records available, this could indicate either good conditions or under-reporting. Considering the typical seasonal rent fluctuations in Queens, you might want to inquire about the rent timing. When is the best time to sign a lease to avoid unexpected increases?",3.1,Correct,No,,
+3002370044,3 MONROE PLACE,Recommended,"3 MONROE PLACE, Brooklyn: 3 residential units, built about 175 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 11 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 0% of NYC buildings (Typical); hazardous-violation risk is higher than 18% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has a solid track record with no heat/hot-water complaints or open violations. The few records available suggest either good conditions or under-reporting, which is a positive sign. The building has also not faced any HPD housing-court cases since 2019, indicating a history of compliance.
+
+However, given the model forecast for winter 2025-26, which suggests a higher risk of heat complaints, you might want to ask the landlord about their heating system and maintenance schedule to ensure it is in good working condition.",4.1,Partly correct,Yes,Says the forecast suggests higher heat risk; the building is at the very bottom (0%).,percentile misread
+2032530231,3045 SEDGWICK AVENUE,Recommended,"3045 SEDGWICK AVENUE, Bronx: 3 residential units, built about 94 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 47% of NYC buildings (Typical); hazardous-violation risk is higher than 35% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has a solid track record with no heat/hot-water complaints or open violations. The lack of records can be a positive sign, indicating either good conditions or under-reporting. Given the typical risk levels for the area, you can expect a generally reliable living environment.
+
+However, you might want to ask the landlord about the building's recent history with maintenance and repairs, particularly since the model forecast suggests a higher risk of heat complaints in the upcoming winter.",3.6,Partly correct,Yes,Says the forecast suggests higher heat risk at the 47th percentile; adds 'for the area'.,percentile misread
+3070830068,1957 WEST 6 STREET,Recommended,"1957 WEST 6 STREET, Brooklyn: 3 residential units, built about 99 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 0% of NYC buildings (Typical); hazardous-violation risk is higher than 0% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Recommended. The building's complaint history and lack of open violations suggest it is well-maintained. With no heat/hot-water complaints in recent winters and no HPD cases since 2019, it appears to be a stable and reliable property. The model forecast indicates that the risk of heat-related complaints is typical for the area, and the same goes for hazardous violations. Given the few records for this building, this could indicate either good conditions or under-reporting, which is reassuring.
+
+How does the landlord handle maintenance and emergency repairs?",3.6,Partly correct,Yes,'typical for the area' — percentiles are citywide; 'well-maintained' overclaims.,invented comparison
+1021800628,730 FT WASHINGTON AVENUE,Consider with caution,"730 FT WASHINGTON AVENUE, Manhattan: 84 residential units, built about 85 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 75% of NYC buildings (Elevated); hazardous-violation risk is higher than 71% (Elevated).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Manhattan, asking rents are usually lowest in January and highest in September, about 2.6% apart.","Our verdict: Consider with caution. The building has a history of higher-than-average risks for heat-related complaints and hazardous violations, which could pose significant comfort and safety concerns. While there have been no recent complaints or violations, the model forecast suggests these risks are likely to be elevated in the coming winter. Given the few records available, this could indicate either good conditions or under-reporting.
+
+Could you inquire about the building's recent maintenance history and any specific measures the landlord is taking to address potential heating issues?",3.3,Partly correct,Yes,Calls a forecast a 'history'; the building has no complaint records.,forecast called history
+1005880066,316 BLEECKER STREET,Recommended,"316 BLEECKER STREET, Manhattan: 3 residential units, built about 170 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 21 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 34% of NYC buildings (Typical); hazardous-violation risk is higher than 29% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Manhattan, asking rents are usually lowest in January and highest in September, about 2.6% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has a solid track record with no heat/hot-water complaints or open violations. The few records available suggest either good conditions or under-reporting, which is reassuring. The building has not faced any HPD housing-court cases since 2019, indicating a stable history.
+
+However, given the model forecast for winter 2025-26, which suggests a higher risk of heat complaints compared to 34% of NYC buildings, you might want to ask the landlord about their heating system and maintenance schedule to ensure it is in good working condition.",4.4,Partly correct,No,Frames a 34th-percentile risk as a concern.,misleading framing
+3014190020,734 CROWN STREET,Not recommended,"734 CROWN STREET, Brooklyn: 4 residential units, built about 100 years ago.
+Heat/hot-water complaints to 311: 1 in winter 2022-23, 1 in 2023-24, 3 in 2024-25.
+Open HPD violations: 4 hazardous (Class C) and 8 Class B.
+Violations since 2022 took a median of 82 days to close.
+HPD housing-court cases since 2019: 1; most recent: Tenant Action opened 2024-12-17 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 89% of NYC buildings (Elevated); hazardous-violation risk is higher than 92% (High).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building has a concerning number of open hazardous (Class C) violations, which could pose significant safety risks. Additionally, the risk of heat-related complaints is higher than 89% of NYC buildings, and the risk of hazardous violations is higher than 92% of NYC buildings. The city has also taken the owner to housing court since 2023, indicating ongoing issues.
+
+Given these facts, you might want to ask the landlord about the specific measures they are taking to address the open violations and ensure safety during the winter months.",3.8,Correct,No,,
+3065807503,1457 WEST 5 STREET,Consider with caution,"1457 WEST 5 STREET, Brooklyn: 24 residential units, built about 10 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 353 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 57% of NYC buildings (Typical); hazardous-violation risk is higher than 56% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Consider with caution. While the building has no open violations and no heat complaints in recent winters, the median time for violations to close is 353 days, which is concerning. Given the model forecast suggests a higher risk of heat complaints and hazardous violations compared to most buildings, you might experience delays in addressing any issues that arise. 
+
+The building has a history of few records, which could indicate either good conditions or under-reporting. You might want to ask the landlord about the building's maintenance practices and any specific concerns you have regarding potential future risks.",3.8,Partly correct,No,'higher risk than most buildings' for a Typical (57th percentile) building.,misleading framing
+3009540061,821A UNION STREET,Recommended,"821A UNION STREET, Brooklyn: 4 residential units, built about 104 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 17 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 40% of NYC buildings (Typical); hazardous-violation risk is higher than 44% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has a solid track record with no heat/hot-water complaints or open violations. The few records available suggest either good conditions or under-reporting, which is reassuring. However, be aware that the model forecast indicates a higher risk of heat-related complaints in winter 2025-26 compared to most buildings in the city.
+
+What specific amenities or services does the landlord offer to help manage potential heating issues during the colder months?",3.6,Partly correct,Yes,Says risk is higher than most buildings at the 40th percentile.,percentile misread
+4161170025,308 BEACH 86 STREET,Not recommended,"308 BEACH 86 STREET, Queens: 3 residential units, built about 19 years ago.
+Heat/hot-water complaints to 311: 1 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 383 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 77% of NYC buildings (Elevated); hazardous-violation risk is higher than 83% (Elevated).
+In Queens, asking rents are usually lowest in January and highest in June, about 6.6% apart.","Our verdict: Not recommended. The building faces a higher risk of heat-related issues compared to 77% of NYC buildings, which could be a significant concern during winter months. Additionally, the risk of hazardous violations is higher than 83% of NYC buildings, indicating potential safety concerns that could take up to 383 days to resolve. You might want to ask the landlord about the building's recent maintenance history and any specific measures in place to address these risks.",3.2,Partly correct,Yes,"Says issues 'could take up to 383 days'; 383 is the median, not a maximum.",misattributed number
+4006930065,31-80 44 STREET,Consider with caution,"31-80 44 STREET, Queens: 16 residential units, built about 96 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+Open HPD violations: 0 hazardous (Class C) and 2 Class B.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 72% of NYC buildings (Elevated); hazardous-violation risk is higher than 70% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Queens, asking rents are usually lowest in January and highest in June, about 6.6% apart.","Our verdict: Consider with caution. The building's history shows no recent heat complaints, but the model forecast suggests a higher risk of heat issues compared to 72% of NYC buildings. Given the building's age and few records, this could indicate either good conditions or under-reporting. The lack of hazardous violations is a positive sign, but the typical risk of hazardous violations is still higher than 70%.
+
+Have you inquired about the building's specific heating system and maintenance schedule to ensure it is up to date and reliable?",3.5,Correct,No,,
+4005560024,21-04 33 AVENUE,Recommended,"21-04 33 AVENUE, Queens: 3 residential units, built about 54 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 0% of NYC buildings (Typical); hazardous-violation risk is higher than 0% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Queens, asking rents are usually lowest in January and highest in June, about 6.6% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has no recent complaints or violations. The lack of heat/hot-water issues in the past winters and the absence of open HPD violations are positive signs. The model forecast suggests that the risk of heat complaints is typical for the area, and there are no ongoing housing-court cases. 
+
+However, given the few records for this building, you might want to ask the landlord about any specific maintenance or repair history that could affect your experience.",3.6,Partly correct,Yes,'typical for the area' — percentiles are citywide.,invented comparison
+2031060131,764 EAST 178 STREET,Recommended,"764 EAST 178 STREET, Bronx: 3 residential units, built about 30 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 29 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 36% of NYC buildings (Typical); hazardous-violation risk is higher than 36% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has a solid track record with no heat/hot-water complaints or open violations. The few records available suggest either good conditions or under-reporting, which is reassuring. Given the typical risk levels for the area, you can expect the building to perform in line with expectations.
+
+Have you considered the timing of your move in relation to the typical rent fluctuations in the Bronx? The asking rents are usually lowest in January and highest in August, with a difference of about 4.4%. When would you be moving in?",4.1,Partly correct,Yes,'typical risk levels for the area' — percentiles are citywide.,invented comparison
+1009147501,501 3RD AVENUE,Recommended,"501 3RD AVENUE, Manhattan: 144 residential units, built about 4 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 57% of NYC buildings (Typical); hazardous-violation risk is higher than 51% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Manhattan, asking rents are usually lowest in January and highest in September, about 2.6% apart.","Our verdict: Recommended. The building's recent performance in heat and hot-water complaints is excellent, with zero reports in the past three winters. Additionally, there are no open Class B or C HPD violations, and no HPD housing-court cases since 2019, indicating a stable and well-maintained environment. However, the model forecast suggests a higher risk of heat complaints in the upcoming winter compared to most NYC buildings. You might want to ask the landlord about their plans for maintaining heat during colder months.",3.4,Partly correct,No,'higher risk than most' for a Typical (57th percentile) building.,misleading framing
+3073400075,2017 COYLE STREET,Recommended,"2017 COYLE STREET, Brooklyn: 3 residential units, built about 94 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 65 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 0% of NYC buildings (Typical); hazardous-violation risk is higher than 18% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has a solid track record with no heat/hot-water complaints or open violations. The few records available suggest either good conditions or under-reporting, which is reassuring. Given the typical risk profile, you can expect a generally stable living environment.
+
+Have you considered asking about the building's asking rents for February and August to understand how they compare to the typical seasonal fluctuations in Brooklyn?",3.2,Correct,No,,
+3051440038,279 ARGYLE ROAD,Recommended,"279 ARGYLE ROAD, Brooklyn: 3 residential units, built about 99 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 0% of NYC buildings (Typical); hazardous-violation risk is higher than 0% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Recommended. The building's complaint history and lack of open violations suggest it is well-maintained. With no heat/hot-water complaints in recent winters and no HPD housing-court cases since 2019, it appears to be in good standing. The model forecast indicates that the risk of heat-related complaints is typical for the area, and there are no significant hazardous-violation risks. Given the few records for this building, this could indicate either good conditions or under-reporting.
+
+What is the asking rent like for this apartment, and how does it compare to the typical rent trends in Brooklyn?",4.0,Partly correct,Yes,'typical for the area' — percentiles are citywide.,invented comparison
+4015870029,94-29 41 AVENUE,Recommended,"94-29 41 AVENUE, Queens: 3 residential units, built about 53 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 0% of NYC buildings (Typical); hazardous-violation risk is higher than 0% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Queens, asking rents are usually lowest in January and highest in June, about 6.6% apart.","Our verdict: Recommended. The building's risk scores fall within the typical range for your chosen priorities, and there have been no heat/hot-water complaints or open violations in recent years. Additionally, there are no HPD housing-court cases against the building since 2019, suggesting a stable and well-maintained environment. However, the model forecast suggests a higher risk of heat complaints in the upcoming winter, which is typical for the area.
+
+Could you ask the landlord about the building's energy efficiency measures to help mitigate potential heating costs?",3.5,Partly correct,Yes,Says higher heat risk for a 0th-percentile building; adds 'for the area'.,percentile misread
+4044090006,31-45 LINDEN PLACE,Recommended,"31-45 LINDEN PLACE, Queens: 4 residential units, built about 38 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 29 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 33% of NYC buildings (Typical); hazardous-violation risk is higher than 40% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Queens, asking rents are usually lowest in January and highest in June, about 6.6% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has a solid track record with no heat/hot-water complaints or open violations. The few records available suggest either good conditions or under-reporting, which is reassuring. However, be aware that the model forecast indicates a higher risk of heat-related complaints and hazardous violations compared to most buildings in the area.
+
+What specific amenities or features are included in the rent, and are there any additional costs you should be aware of?",3.4,Partly correct,Yes,Says risk is higher than most buildings 'in the area' at the 33rd-40th percentile.,percentile misread
+4033620037,21-23 AMORY COURT,Recommended,"21-23 AMORY COURT, Queens: 3 residential units, built about 59 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+HPD housing-court cases since 2019: 1; most recent: Tenant Action/Harrassment opened 2022-09-26 (status: CLOSED).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 0% of NYC buildings (Typical); hazardous-violation risk is higher than 0% (Typical).
+In Queens, asking rents are usually lowest in January and highest in June, about 6.6% apart.","Our verdict: Recommended. The building has a typical risk profile for your chosen priorities, with no heat/hot-water complaints in recent winters and no open violations. The single past housing-court case has been resolved, indicating a stable history. The model forecast suggests a typical risk for heat-related complaints and hazardous violations. Given the typical seasonal rent fluctuations in the area, you might want to consider your move-in timing to align with lower asking rents.
+
+Could you ask the landlord about the building's maintenance schedule and any planned upgrades for the upcoming winter?",3.5,Correct,No,,
+2035230047,535 SOUNDVIEW AVENUE,Recommended,"535 SOUNDVIEW AVENUE, Bronx: 3 residential units, built about 54 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 36% of NYC buildings (Typical); hazardous-violation risk is higher than 34% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Bronx, asking rents are usually lowest in January and highest in August, about 4.4% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has no recent complaints or violations. The absence of heat/hot-water issues in the past three winters is a positive sign. The few existing records suggest either good conditions or under-reporting, which is reassuring. Given the typical seasonal trends in the Bronx, you might want to consider the rent timing, as asking rents are usually lowest in January and highest in August.
+
+What is the landlord's policy on rent adjustments based on the season?",3.5,Correct,No,,
+3031710065,39 TROUTMAN STREET,Not recommended,"39 TROUTMAN STREET, Brooklyn: 6 residential units, built about 13 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 4 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 86 days to close.
+HPD housing-court cases since 2019: 1; most recent: Tenant Action/Harrassment opened 2026-09-09 (status: PENDING).
+Model forecast for winter 2025-26: heat-complaint risk is higher than 78% of NYC buildings (Elevated); hazardous-violation risk is higher than 82% (Elevated).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building faces a higher risk of heat-related issues compared to 78% of NYC buildings, and the risk of hazardous violations is higher than 82% of NYC buildings. Additionally, the city has taken the owner to housing court since 2023, indicating potential ongoing issues. 
+
+Given the model forecast suggests an elevated risk for heat complaints and hazardous violations, you might want to ask the landlord about the building's recent maintenance history and any specific measures they have in place to address these risks.",3.6,Correct,No,"Faithful to the verdict reasons (the 'city took owner to court' wording comes from our code, not the LLM).",
+3009890028,444 5 STREET,Recommended,"444 5 STREET, Brooklyn: 4 residential units, built about 104 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 40% of NYC buildings (Typical); hazardous-violation risk is higher than 41% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Recommended. The building has a typical risk score for the priorities you've chosen, with no heat or hot-water complaints in recent winters and no open violations or housing-court cases since 2019. The few existing records suggest either good conditions or under-reporting. However, the model forecast suggests a higher risk of heat complaints in the upcoming winter compared to 40% of NYC buildings.
+
+What is the asking rent like in this building during the summer months, and how does it compare to the typical seasonal variation in Brooklyn?",3.5,Partly correct,No,Frames a 40th-percentile risk as a concern.,misleading framing
+3007937504,629 51 STREET,Recommended,"629 51 STREET, Brooklyn: 16 residential units, built about 15 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+No open Class B or C HPD violations in our data.
+Violations since 2022 took a median of 61 days to close.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 53% of NYC buildings (Typical); hazardous-violation risk is higher than 58% (Typical).
+Few records exist for this building, which can mean good conditions or under-reporting.
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Recommended. The building's risk scores are in the typical range for your chosen priorities, and it has a solid track record with no heat/hot-water complaints or open violations. The few records available suggest either good conditions or under-reporting, which is reassuring. However, be aware that the model forecast indicates a higher risk of heat-related complaints in the upcoming winter compared to most NYC buildings.
+
+What specific amenities or features are included in the rent, and are there any additional costs you should be aware of?",3.4,Partly correct,No,'higher risk than most' for a Typical (53rd percentile) building.,misleading framing
+3041650046,25 HILL STREET,Not recommended,"25 HILL STREET, Brooklyn: 3 residential units, built about 5 years ago.
+Heat/hot-water complaints to 311: 0 in winter 2022-23, 0 in 2023-24, 0 in 2024-25.
+Open HPD violations: 4 hazardous (Class C) and 7 Class B.
+No HPD housing-court cases against this building since 2019.
+Model forecast for winter 2025-26: heat-complaint risk is higher than 68% of NYC buildings (Typical); hazardous-violation risk is higher than 76% (Elevated).
+In Brooklyn, asking rents are usually lowest in February and highest in August, about 6.4% apart.","Our verdict: Not recommended. The building has four open hazardous (Class C) violations, which indicates a higher risk of safety issues compared to 76% of other NYC buildings. Given the model forecast, you might face a higher risk of heat-related complaints during winter, aligning with the typical risk level.
+
+The building has a history of open violations and a higher risk of hazardous conditions. You might want to ask the landlord about the specific measures taken to address these violations and ensure your safety.",3.2,Partly correct,Yes,Ties the count of 4 Class C violations to the 76% forecast.,misattributed number

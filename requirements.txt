@@ -1,0 +1,9 @@
+# Pipeline (scripts/)
+pyspark>=3.5
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14
+requests>=2.31
+matplotlib>=3.7
+# App (app/requirements.txt has the app-only subset)
+streamlit>=1.32

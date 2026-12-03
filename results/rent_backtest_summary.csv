@@ -1,0 +1,4 @@
+forecast,median_MAPE_2024_pct,areas
+naive (last observed value),6.62,149
+same month last year,7.36,149
+last value + seasonal index,6.34,149

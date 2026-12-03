@@ -1,0 +1,2149 @@
+area,area_type,month,index
+Astoria,neighborhood,1,0.9800218043382825
+Astoria,neighborhood,2,0.9784804155593618
+Astoria,neighborhood,3,0.9787690968782532
+Astoria,neighborhood,4,0.9971197814142618
+Astoria,neighborhood,5,1.009892487021943
+Astoria,neighborhood,6,1.015985485330677
+Astoria,neighborhood,7,1.0204968481031305
+Astoria,neighborhood,8,1.0273691839675099
+Astoria,neighborhood,9,1.0214440222333594
+Astoria,neighborhood,10,1.0060783037432484
+Astoria,neighborhood,11,0.988709676715248
+Astoria,neighborhood,12,0.9829949439011907
+Auburndale,neighborhood,1,0.9726041066670879
+Auburndale,neighborhood,2,1.0002272330552546
+Auburndale,neighborhood,3,1.0207733949690754
+Auburndale,neighborhood,4,1.0101034211532927
+Auburndale,neighborhood,5,0.9940440176981212
+Auburndale,neighborhood,6,1.0075352069387107
+Auburndale,neighborhood,7,0.9915905059097432
+Auburndale,neighborhood,8,0.980495651851817
+Auburndale,neighborhood,9,1.0532703448913527
+Auburndale,neighborhood,10,1.0237167798539961
+Auburndale,neighborhood,11,0.9760361269744282
+Auburndale,neighborhood,12,0.9644404087376499
+Bath Beach,neighborhood,1,0.9722926271215179
+Bath Beach,neighborhood,2,0.9510362440056982
+Bath Beach,neighborhood,3,0.9889802260960724
+Bath Beach,neighborhood,4,1.0519002866745084
+Bath Beach,neighborhood,5,1.0254362392872483
+Bath Beach,neighborhood,6,1.0009046577094898
+Bath Beach,neighborhood,7,0.9945578511861372
+Bath Beach,neighborhood,8,1.0151164910535264
+Bath Beach,neighborhood,9,1.0077434086595771
+Bath Beach,neighborhood,10,0.9977526360398442
+Bath Beach,neighborhood,11,0.9961850854597483
+Bath Beach,neighborhood,12,0.9797015209998473
+Battery Park City,neighborhood,1,0.9695889167613732
+Battery Park City,neighborhood,2,0.9480994438481488
+Battery Park City,neighborhood,3,0.9400678232955088
+Battery Park City,neighborhood,4,0.9519487731840479
+Battery Park City,neighborhood,5,1.0175947116599195
+Battery Park City,neighborhood,6,1.0398815022032646
+Battery Park City,neighborhood,7,1.052415339713776
+Battery Park City,neighborhood,8,1.049738195189704
+Battery Park City,neighborhood,9,1.05303943104854
+Battery Park City,neighborhood,10,1.0274608045132052
+Battery Park City,neighborhood,11,0.9855211855426759
+Battery Park City,neighborhood,12,0.9767851694787232
+Bay Ridge,neighborhood,1,0.9834312173711185
+Bay Ridge,neighborhood,2,0.982573970866969
+Bay Ridge,neighborhood,3,0.9864312634114694
+Bay Ridge,neighborhood,4,0.995866941591211
+Bay Ridge,neighborhood,5,1.0168321886413993
+Bay Ridge,neighborhood,6,1.0026285135142878
+Bay Ridge,neighborhood,7,0.9921573686443422
+Bay Ridge,neighborhood,8,1.0205953876433433
+Bay Ridge,neighborhood,9,1.0136414613155194
+Bay Ridge,neighborhood,10,0.9995489813066183
+Bay Ridge,neighborhood,11,1.0056986523353777
+Bay Ridge,neighborhood,12,1.010917339446728
+Baychester,neighborhood,1,0.9445438282647586
+Baychester,neighborhood,2,1.1386769822808007
+Baychester,neighborhood,3,1.214060351115252
+Baychester,neighborhood,4,1.0335159017617404
+Baychester,neighborhood,5,1.060708924527791
+Baychester,neighborhood,6,0.8962660331546413
+Baychester,neighborhood,7,0.9841754019087696
+Baychester,neighborhood,8,0.9779679235177126
+Baychester,neighborhood,9,0.9127477129790964
+Baychester,neighborhood,10,0.8387410047628314
+Baychester,neighborhood,11,0.8804722269446856
+Baychester,neighborhood,12,0.7711817859939732
+Bayside,neighborhood,1,0.99030229430279
+Bayside,neighborhood,2,0.9695882376056282
+Bayside,neighborhood,3,0.9836249131836898
+Bayside,neighborhood,4,0.9880487084970062
+Bayside,neighborhood,5,0.9794109804589823
+Bayside,neighborhood,6,1.0194222135264106
+Bayside,neighborhood,7,1.0180641407258577
+Bayside,neighborhood,8,1.0102055753510957
+Bayside,neighborhood,9,1.0066705856639533
+Bayside,neighborhood,10,1.0283104415430584
+Bayside,neighborhood,11,1.008038794117384
+Bayside,neighborhood,12,1.0100835265131711
+Bedford Park,neighborhood,1,0.983433635354738
+Bedford Park,neighborhood,2,0.9679587033791285
+Bedford Park,neighborhood,3,1.0042008919329577
+Bedford Park,neighborhood,4,0.9996316947309585
+Bedford Park,neighborhood,5,0.9893294967815016
+Bedford Park,neighborhood,6,1.006279458705327
+Bedford Park,neighborhood,7,1.0025628593026532
+Bedford Park,neighborhood,8,1.042361666802505
+Bedford Park,neighborhood,9,1.01742312756058
+Bedford Park,neighborhood,10,1.0360700650071293
+Bedford Park,neighborhood,11,1.0120554037803497
+Bedford Park,neighborhood,12,0.9806929719019705
+Bedford-Stuyvesant,neighborhood,1,0.9835545926697127
+Bedford-Stuyvesant,neighborhood,2,0.9813750873405417
+Bedford-Stuyvesant,neighborhood,3,0.9795180055306624
+Bedford-Stuyvesant,neighborhood,4,0.9928576469938137
+Bedford-Stuyvesant,neighborhood,5,1.0067214787327128
+Bedford-Stuyvesant,neighborhood,6,1.0212974549095664
+Bedford-Stuyvesant,neighborhood,7,1.026136568432063
+Bedford-Stuyvesant,neighborhood,8,1.022600769630683
+Bedford-Stuyvesant,neighborhood,9,1.009279653334684
+Bedford-Stuyvesant,neighborhood,10,1.0054037389903199
+Bedford-Stuyvesant,neighborhood,11,0.9930350258941452
+Bedford-Stuyvesant,neighborhood,12,0.9897366501297851
+Bellerose,neighborhood,1,1.073491898874516
+Bellerose,neighborhood,2,1.0362611390011085
+Bellerose,neighborhood,3,0.9635890523653092
+Bellerose,neighborhood,4,0.9572213909773782
+Bellerose,neighborhood,5,0.9318627918956213
+Bellerose,neighborhood,6,0.9710767601641418
+Bellerose,neighborhood,7,0.9525699481308423
+Bellerose,neighborhood,8,0.9812664644943647
+Bellerose,neighborhood,9,1.0993193020353582
+Bellerose,neighborhood,10,1.0302042953300947
+Bellerose,neighborhood,11,1.0131802561587906
+Bellerose,neighborhood,12,0.9904435968557387
+Belmont,neighborhood,1,0.9522025176782195
+Belmont,neighborhood,2,0.9943724393265957
+Belmont,neighborhood,3,0.9528744059284743
+Belmont,neighborhood,4,0.9674285031395206
+Belmont,neighborhood,5,1.0063484511971799
+Belmont,neighborhood,6,0.9843399092428174
+Belmont,neighborhood,7,1.0166903096539994
+Belmont,neighborhood,8,1.0027066504751683
+Belmont,neighborhood,9,1.0573216192906545
+Belmont,neighborhood,10,1.0519930738803438
+Belmont,neighborhood,11,1.0195361625115855
+Belmont,neighborhood,12,1.0326755869196977
+Bensonhurst,neighborhood,1,1.0019997443400428
+Bensonhurst,neighborhood,2,1.0205798474430854
+Bensonhurst,neighborhood,3,1.0143503213974232
+Bensonhurst,neighborhood,4,1.0069619509512486
+Bensonhurst,neighborhood,5,1.01416054229611
+Bensonhurst,neighborhood,6,1.0096450919325457
+Bensonhurst,neighborhood,7,1.008723443439181
+Bensonhurst,neighborhood,8,1.0186053935006514
+Bensonhurst,neighborhood,9,0.9990691676264328
+Bensonhurst,neighborhood,10,0.9742755605985758
+Bensonhurst,neighborhood,11,0.9449465559753591
+Bensonhurst,neighborhood,12,1.0044398987878123
+Bergen Beach,neighborhood,1,1.0427058959934568
+Bergen Beach,neighborhood,2,1.0033841253202804
+Bergen Beach,neighborhood,3,0.9765017453556254
+Bergen Beach,neighborhood,4,0.9665559396573481
+Bergen Beach,neighborhood,5,0.9710685062879322
+Bergen Beach,neighborhood,6,0.9316429651517613
+Bergen Beach,neighborhood,7,1.0159323838781047
+Bergen Beach,neighborhood,8,1.0508250594437423
+Bergen Beach,neighborhood,9,1.017812282148471
+Bergen Beach,neighborhood,10,1.0623765851135485
+Bergen Beach,neighborhood,11,1.0302531835427575
+Bergen Beach,neighborhood,12,0.977103427929299
+Boerum Hill,neighborhood,1,0.9758353689260211
+Boerum Hill,neighborhood,2,0.9822492080371623
+Boerum Hill,neighborhood,3,0.9851738650560583
+Boerum Hill,neighborhood,4,1.0170643388435379
+Boerum Hill,neighborhood,5,1.042606010001606
+Boerum Hill,neighborhood,6,1.0202277344868358
+Boerum Hill,neighborhood,7,1.022454647126029
+Boerum Hill,neighborhood,8,1.005692119903114
+Boerum Hill,neighborhood,9,1.007231195951817
+Boerum Hill,neighborhood,10,0.990597183580324
+Boerum Hill,neighborhood,11,0.9759007830663646
+Boerum Hill,neighborhood,12,0.9954329442893376
+Borough Park,neighborhood,1,0.9453111998518631
+Borough Park,neighborhood,2,1.0201679329020572
+Borough Park,neighborhood,3,1.0093205629557191
+Borough Park,neighborhood,4,0.999299284801031
+Borough Park,neighborhood,5,1.0026747618621485
+Borough Park,neighborhood,6,0.99821401498553
+Borough Park,neighborhood,7,1.0111769708384761
+Borough Park,neighborhood,8,1.0297918106199309
+Borough Park,neighborhood,9,1.0374317403883564
+Borough Park,neighborhood,10,1.004755595110235
+Borough Park,neighborhood,11,0.974342659621545
+Borough Park,neighborhood,12,0.9646023057183682
+Briarwood,neighborhood,1,0.9855302708984555
+Briarwood,neighborhood,2,0.981906240556039
+Briarwood,neighborhood,3,1.0037142543052384
+Briarwood,neighborhood,4,0.9831672996950657
+Briarwood,neighborhood,5,1.0114015268248777
+Briarwood,neighborhood,6,1.0151593302230495
+Briarwood,neighborhood,7,1.0331543133808234
+Briarwood,neighborhood,8,1.0212018711037967
+Briarwood,neighborhood,9,1.010786601635255
+Briarwood,neighborhood,10,0.9987874258052337
+Briarwood,neighborhood,11,0.9762015268602117
+Briarwood,neighborhood,12,0.9905250338009443
+Brighton Beach,neighborhood,1,1.0005923417146416
+Brighton Beach,neighborhood,2,1.0013354286533627
+Brighton Beach,neighborhood,3,1.0108530545108487
+Brighton Beach,neighborhood,4,0.9970602964289075
+Brighton Beach,neighborhood,5,0.9970224749238551
+Brighton Beach,neighborhood,6,1.0061124998792155
+Brighton Beach,neighborhood,7,0.9980579491899138
+Brighton Beach,neighborhood,8,1.0017532247706158
+Brighton Beach,neighborhood,9,0.9946809633619571
+Brighton Beach,neighborhood,10,0.9939406321346724
+Brighton Beach,neighborhood,11,0.9928057758999607
+Brighton Beach,neighborhood,12,0.9972633226673032
+Bronx,borough,1,0.9798429092584261
+Bronx,borough,2,0.9945570241540916
+Bronx,borough,3,0.9939621986539748
+Bronx,borough,4,1.0109059260495632
+Bronx,borough,5,1.0136094791411618
+Bronx,borough,6,1.0153189444743258
+Bronx,borough,7,1.013081927671667
+Bronx,borough,8,1.0232118656590736
+Bronx,borough,9,1.0032999594935166
+Bronx,borough,10,0.9933361435481891
+Bronx,borough,11,0.9954913106333447
+Bronx,borough,12,0.9849152226299366
+Bronxwood,neighborhood,1,0.9543746873746158
+Bronxwood,neighborhood,2,0.9910121197498847
+Bronxwood,neighborhood,3,0.9614209667952083
+Bronxwood,neighborhood,4,1.038363888774753
+Bronxwood,neighborhood,5,0.9958516314166082
+Bronxwood,neighborhood,6,0.9943087173496774
+Bronxwood,neighborhood,7,1.0065707948080211
+Bronxwood,neighborhood,8,1.0207347959823547
+Bronxwood,neighborhood,9,1.0503062779903114
+Bronxwood,neighborhood,10,1.0024901122906589
+Bronxwood,neighborhood,11,1.0224396398311102
+Bronxwood,neighborhood,12,1.0154947993174792
+Brooklyn,borough,1,0.9742103751906942
+Brooklyn,borough,2,0.973843733981411
+Brooklyn,borough,3,0.977793891421229
+Brooklyn,borough,4,0.992379787335785
+Brooklyn,borough,5,1.0047980847909739
+Brooklyn,borough,6,1.0196739002650015
+Brooklyn,borough,7,1.0353900401139455
+Brooklyn,borough,8,1.0362053189700933
+Brooklyn,borough,9,1.0308543420469007
+Brooklyn,borough,10,1.0099569399642556
+Brooklyn,borough,11,0.9834153732829007
+Brooklyn,borough,12,0.9780507340589303
+Brooklyn Heights,neighborhood,1,0.9869648116070148
+Brooklyn Heights,neighborhood,2,1.00748795047966
+Brooklyn Heights,neighborhood,3,0.9949773488922351
+Brooklyn Heights,neighborhood,4,0.982284871440941
+Brooklyn Heights,neighborhood,5,0.9693586400536026
+Brooklyn Heights,neighborhood,6,0.9845966966400791
+Brooklyn Heights,neighborhood,7,1.0094852166570534
+Brooklyn Heights,neighborhood,8,1.0270667574715766
+Brooklyn Heights,neighborhood,9,1.0490717661252502
+Brooklyn Heights,neighborhood,10,1.0390453929561574
+Brooklyn Heights,neighborhood,11,0.9934803100794979
+Brooklyn Heights,neighborhood,12,0.9820208813894096
+Brookville,neighborhood,1,0.9705506877173349
+Brookville,neighborhood,2,0.9548145062370649
+Brookville,neighborhood,3,0.9808354938702467
+Brookville,neighborhood,4,1.0340185140474931
+Brookville,neighborhood,5,1.071269847415052
+Brookville,neighborhood,6,1.091514867291607
+Brookville,neighborhood,7,1.0284703151905032
+Brookville,neighborhood,8,1.051296353548497
+Brookville,neighborhood,9,1.0110319173013191
+Brookville,neighborhood,10,1.0602545781435317
+Brookville,neighborhood,11,0.8603286581275328
+Brookville,neighborhood,12,0.9565273355946342
+Brownsville,neighborhood,1,0.984978645366529
+Brownsville,neighborhood,2,0.9854331903181465
+Brownsville,neighborhood,3,1.0032260306417935
+Brownsville,neighborhood,4,1.0056920613488685
+Brownsville,neighborhood,5,1.0162790758979514
+Brownsville,neighborhood,6,1.0240154636482257
+Brownsville,neighborhood,7,1.0135814012896787
+Brownsville,neighborhood,8,1.025384993424549
+Brownsville,neighborhood,9,0.9852235852261586
+Brownsville,neighborhood,10,0.9848525897185605
+Brownsville,neighborhood,11,1.0020791681636692
+Brownsville,neighborhood,12,0.9996980258597613
+Bushwick,neighborhood,1,0.978261752596689
+Bushwick,neighborhood,2,0.9876676053341602
+Bushwick,neighborhood,3,0.9958831615473057
+Bushwick,neighborhood,4,1.0089905684183353
+Bushwick,neighborhood,5,1.0124124094177203
+Bushwick,neighborhood,6,1.0080774541643707
+Bushwick,neighborhood,7,1.0259559588905152
+Bushwick,neighborhood,8,1.0325812072064786
+Bushwick,neighborhood,9,1.017467145001422
+Bushwick,neighborhood,10,0.9922710417984246
+Bushwick,neighborhood,11,0.9751883216056543
+Bushwick,neighborhood,12,0.9706076249888126
+Cambria Heights,neighborhood,1,0.9835027914843796
+Cambria Heights,neighborhood,2,0.8393601088227339
+Cambria Heights,neighborhood,3,1.0913845232410264
+Cambria Heights,neighborhood,4,1.3046221213131468
+Cambria Heights,neighborhood,5,1.1545827117443384
+Cambria Heights,neighborhood,6,0.6042837672333271
+Cambria Heights,neighborhood,7,0.8774745259003796
+Cambria Heights,neighborhood,8,1.1682751627372463
+Cambria Heights,neighborhood,9,1.113711198971792
+Cambria Heights,neighborhood,10,1.0633015368223264
+Cambria Heights,neighborhood,11,0.932256302905131
+Cambria Heights,neighborhood,12,0.9046490323749374
+Canarsie,neighborhood,1,1.0086527299128867
+Canarsie,neighborhood,2,0.9294794761498838
+Canarsie,neighborhood,3,0.9392796508387572
+Canarsie,neighborhood,4,1.006254975337776
+Canarsie,neighborhood,5,1.0025639403017268
+Canarsie,neighborhood,6,1.0001587614246508
+Canarsie,neighborhood,7,1.0243586732396124
+Canarsie,neighborhood,8,1.0119925329003
+Canarsie,neighborhood,9,1.0282803135159253
+Canarsie,neighborhood,10,1.0155139675510267
+Canarsie,neighborhood,11,1.0302798801068127
+Canarsie,neighborhood,12,1.0366509352092312
+Carroll Gardens,neighborhood,1,0.9585168576919517
+Carroll Gardens,neighborhood,2,0.9514861569389215
+Carroll Gardens,neighborhood,3,0.9690187329657229
+Carroll Gardens,neighborhood,4,1.0075264796026588
+Carroll Gardens,neighborhood,5,1.0244921388347414
+Carroll Gardens,neighborhood,6,1.013305779562358
+Carroll Gardens,neighborhood,7,1.0033506985846696
+Carroll Gardens,neighborhood,8,1.041965297289414
+Carroll Gardens,neighborhood,9,1.0461933002486032
+Carroll Gardens,neighborhood,10,1.0118295607956456
+Carroll Gardens,neighborhood,11,1.0045702169910264
+Carroll Gardens,neighborhood,12,0.986691992697435
+Castle Hill,neighborhood,1,1.0291244156380361
+Castle Hill,neighborhood,2,0.9976921346407571
+Castle Hill,neighborhood,3,0.9752835294104091
+Castle Hill,neighborhood,4,0.926638697020228
+Castle Hill,neighborhood,5,0.9117470912254341
+Castle Hill,neighborhood,6,1.0174029411329917
+Castle Hill,neighborhood,7,1.0031286524584897
+Castle Hill,neighborhood,8,1.0661698684885457
+Castle Hill,neighborhood,9,1.0048678638583637
+Castle Hill,neighborhood,10,1.0247433529167822
+Castle Hill,neighborhood,11,1.0596089082700582
+Castle Hill,neighborhood,12,0.9910264659843755
+Central Harlem,neighborhood,1,0.9747442407566509
+Central Harlem,neighborhood,2,0.9702593973357658
+Central Harlem,neighborhood,3,0.9791926956360164
+Central Harlem,neighborhood,4,1.0046815240605396
+Central Harlem,neighborhood,5,1.0080314667395054
+Central Harlem,neighborhood,6,1.0195845474570568
+Central Harlem,neighborhood,7,1.034023559334711
+Central Harlem,neighborhood,8,1.0306789263221305
+Central Harlem,neighborhood,9,1.0192238838684982
+Central Harlem,neighborhood,10,0.9994991104538994
+Central Harlem,neighborhood,11,0.9921710844608703
+Central Harlem,neighborhood,12,0.976811479631005
+Central Park South,neighborhood,1,1.0104325252606645
+Central Park South,neighborhood,2,1.0204598872909407
+Central Park South,neighborhood,3,0.9818797082457705
+Central Park South,neighborhood,4,0.9596800981467524
+Central Park South,neighborhood,5,0.9888469120576364
+Central Park South,neighborhood,6,0.9554900829385443
+Central Park South,neighborhood,7,0.9753886544927793
+Central Park South,neighborhood,8,0.9728276172985293
+Central Park South,neighborhood,9,1.016760264322105
+Central Park South,neighborhood,10,1.0401648594962565
+Central Park South,neighborhood,11,1.0480386648584072
+Central Park South,neighborhood,12,1.025761103545538
+Chelsea,neighborhood,1,0.9761210319364719
+Chelsea,neighborhood,2,0.9920509323019686
+Chelsea,neighborhood,3,0.9950894577877905
+Chelsea,neighborhood,4,0.9971433907922663
+Chelsea,neighborhood,5,1.0095524871611894
+Chelsea,neighborhood,6,1.0177106663639421
+Chelsea,neighborhood,7,1.011614018480976
+Chelsea,neighborhood,8,1.010000653761448
+Chelsea,neighborhood,9,1.0171519287615027
+Chelsea,neighborhood,10,1.012831072026444
+Chelsea,neighborhood,11,0.9950771546742941
+Chelsea,neighborhood,12,0.9821215401497416
+Chinatown,neighborhood,1,0.9885813162507191
+Chinatown,neighborhood,2,0.9642738570197815
+Chinatown,neighborhood,3,0.9840941414186652
+Chinatown,neighborhood,4,0.9952970848500334
+Chinatown,neighborhood,5,1.0322229179740072
+Chinatown,neighborhood,6,1.0533298681875871
+Chinatown,neighborhood,7,0.9970571514347195
+Chinatown,neighborhood,8,0.9935564977752972
+Chinatown,neighborhood,9,1.0217284120769041
+Chinatown,neighborhood,10,1.0026818732409657
+Chinatown,neighborhood,11,0.9915542682665033
+Chinatown,neighborhood,12,0.9964924538543796
+City Island,neighborhood,1,0.8367733660904186
+City Island,neighborhood,2,0.8593019012560592
+City Island,neighborhood,3,0.9324129536272796
+City Island,neighborhood,4,0.9762020484095855
+City Island,neighborhood,5,0.9867689916444057
+City Island,neighborhood,6,1.0218373314296065
+City Island,neighborhood,7,0.9774431578784486
+City Island,neighborhood,8,1.1196142745342164
+City Island,neighborhood,9,1.1013869847404578
+City Island,neighborhood,10,1.0728860198221633
+City Island,neighborhood,11,1.0154633915288258
+City Island,neighborhood,12,1.0518308685706959
+Civic Center,neighborhood,1,1.0360505317762978
+Civic Center,neighborhood,2,0.9955745341496393
+Civic Center,neighborhood,3,1.04104026796633
+Civic Center,neighborhood,4,1.0480825082293772
+Civic Center,neighborhood,5,1.0683272358759062
+Civic Center,neighborhood,6,1.0049722583705258
+Civic Center,neighborhood,7,0.9947962896368163
+Civic Center,neighborhood,8,0.9976858572629553
+Civic Center,neighborhood,9,1.0668803646531477
+Civic Center,neighborhood,10,0.9270611412806122
+Civic Center,neighborhood,11,0.9229061584543367
+Civic Center,neighborhood,12,0.933612386618336
+Clearview,neighborhood,1,0.9631961394386758
+Clearview,neighborhood,2,1.003959458385047
+Clearview,neighborhood,3,1.003153610077731
+Clearview,neighborhood,4,0.9725302531660374
+Clearview,neighborhood,5,0.9144908904383816
+Clearview,neighborhood,6,1.019657049864233
+Clearview,neighborhood,7,1.0338148962585108
+Clearview,neighborhood,8,0.9966625197432429
+Clearview,neighborhood,9,1.0535182351618264
+Clearview,neighborhood,10,1.0517203865478773
+Clearview,neighborhood,11,1.0101836551909575
+Clearview,neighborhood,12,0.9686374786040828
+Clinton Hill,neighborhood,1,0.9892468408421607
+Clinton Hill,neighborhood,2,0.9913295837679711
+Clinton Hill,neighborhood,3,0.9947352895366854
+Clinton Hill,neighborhood,4,0.996874744481727
+Clinton Hill,neighborhood,5,1.0045801057134371
+Clinton Hill,neighborhood,6,1.0075379462702
+Clinton Hill,neighborhood,7,1.000352557706714
+Clinton Hill,neighborhood,8,1.0214890867060387
+Clinton Hill,neighborhood,9,1.0249063359556603
+Clinton Hill,neighborhood,10,1.0086060364095664
+Clinton Hill,neighborhood,11,0.9918618319413295
+Clinton Hill,neighborhood,12,0.9843193759910577
+Cobble Hill,neighborhood,1,0.9435930590915952
+Cobble Hill,neighborhood,2,0.9787000977771683
+Cobble Hill,neighborhood,3,0.9716514497449911
+Cobble Hill,neighborhood,4,0.984799333646821
+Cobble Hill,neighborhood,5,1.018284474600843
+Cobble Hill,neighborhood,6,1.008302268788591
+Cobble Hill,neighborhood,7,1.0365363798433087
+Cobble Hill,neighborhood,8,1.0585914950471835
+Cobble Hill,neighborhood,9,1.0465904772085382
+Cobble Hill,neighborhood,10,1.0049062395656965
+Cobble Hill,neighborhood,11,0.9970464931487679
+Cobble Hill,neighborhood,12,0.9789918222164423
+College Point,neighborhood,1,1.0097379081803097
+College Point,neighborhood,2,0.9546841909753035
+College Point,neighborhood,3,1.0154509415686648
+College Point,neighborhood,4,1.002378840969084
+College Point,neighborhood,5,1.0355801913551912
+College Point,neighborhood,6,1.0150401039893568
+College Point,neighborhood,7,0.9745130018436778
+College Point,neighborhood,8,0.9651337611655375
+College Point,neighborhood,9,1.0204227973010265
+College Point,neighborhood,10,1.0181870385625904
+College Point,neighborhood,11,1.0063613043507407
+College Point,neighborhood,12,1.0057561378062385
+Columbia St Waterfront District,neighborhood,1,0.9782139987073446
+Columbia St Waterfront District,neighborhood,2,0.9849814720441573
+Columbia St Waterfront District,neighborhood,3,0.9716265627091016
+Columbia St Waterfront District,neighborhood,4,1.004373180483454
+Columbia St Waterfront District,neighborhood,5,1.0278603820942072
+Columbia St Waterfront District,neighborhood,6,1.0356306904830819
+Columbia St Waterfront District,neighborhood,7,1.0485586420088682
+Columbia St Waterfront District,neighborhood,8,1.01932903699577
+Columbia St Waterfront District,neighborhood,9,1.015016337612371
+Columbia St Waterfront District,neighborhood,10,0.9953642475171062
+Columbia St Waterfront District,neighborhood,11,0.9903379753863807
+Columbia St Waterfront District,neighborhood,12,0.9405621855589057
+Concourse,neighborhood,1,0.975311854762988
+Concourse,neighborhood,2,0.9896933257365738
+Concourse,neighborhood,3,0.9865910191217273
+Concourse,neighborhood,4,1.0092126011159719
+Concourse,neighborhood,5,1.0173285434813477
+Concourse,neighborhood,6,1.009031526869522
+Concourse,neighborhood,7,1.0215523829388418
+Concourse,neighborhood,8,1.0151507036078895
+Concourse,neighborhood,9,1.0141687556120254
+Concourse,neighborhood,10,1.003498291072893
+Concourse,neighborhood,11,0.9774589782559304
+Concourse,neighborhood,12,0.9709292472740717
+Coney Island,neighborhood,1,0.9996034317917619
+Coney Island,neighborhood,2,1.0008918354172769
+Coney Island,neighborhood,3,0.9837884245078075
+Coney Island,neighborhood,4,0.9795121489145165
+Coney Island,neighborhood,5,0.9900513593476659
+Coney Island,neighborhood,6,0.978828910904805
+Coney Island,neighborhood,7,1.01337551067476
+Coney Island,neighborhood,8,1.0110321963203683
+Coney Island,neighborhood,9,1.0163215662810117
+Coney Island,neighborhood,10,1.0167336277536367
+Coney Island,neighborhood,11,1.017105142478689
+Coney Island,neighborhood,12,1.0205187880885918
+Corona,neighborhood,1,0.9891378681370424
+Corona,neighborhood,2,0.9675797706781664
+Corona,neighborhood,3,0.9717415600299213
+Corona,neighborhood,4,1.0112800042329968
+Corona,neighborhood,5,1.0146337221973858
+Corona,neighborhood,6,1.0073485477429094
+Corona,neighborhood,7,1.0174754141334397
+Corona,neighborhood,8,1.036029910229188
+Corona,neighborhood,9,0.9768027335341479
+Corona,neighborhood,10,0.9839329499842375
+Corona,neighborhood,11,0.9857255311492772
+Corona,neighborhood,12,1.0613899754873473
+Country Club,neighborhood,1,0.9570643380373453
+Country Club,neighborhood,2,1.065489023174281
+Country Club,neighborhood,3,1.0667840730459413
+Country Club,neighborhood,4,0.9471248595827176
+Country Club,neighborhood,5,0.9831746644356844
+Country Club,neighborhood,6,1.0601669754589969
+Country Club,neighborhood,7,1.0404904183120385
+Country Club,neighborhood,8,0.948199375683371
+Country Club,neighborhood,9,1.0486209639357174
+Country Club,neighborhood,10,0.9001422039063597
+Country Club,neighborhood,11,0.991262045708615
+Country Club,neighborhood,12,0.9921018623402009
+Crotona Park East,neighborhood,1,0.9333391542463323
+Crotona Park East,neighborhood,2,0.9852504757381263
+Crotona Park East,neighborhood,3,1.032223636994638
+Crotona Park East,neighborhood,4,0.994336900622768
+Crotona Park East,neighborhood,5,1.071235165151536
+Crotona Park East,neighborhood,6,1.0612741508082852
+Crotona Park East,neighborhood,7,1.0016114916754548
+Crotona Park East,neighborhood,8,0.9931295581933484
+Crotona Park East,neighborhood,9,1.001765014873615
+Crotona Park East,neighborhood,10,0.9895330188737509
+Crotona Park East,neighborhood,11,1.028366062313233
+Crotona Park East,neighborhood,12,0.9358173853913077
+Crown Heights,neighborhood,1,0.9785499909541657
+Crown Heights,neighborhood,2,0.985593904983957
+Crown Heights,neighborhood,3,0.988105366437807
+Crown Heights,neighborhood,4,0.9976405707785845
+Crown Heights,neighborhood,5,1.0091175611608052
+Crown Heights,neighborhood,6,1.0233653513539214
+Crown Heights,neighborhood,7,1.0360495895875554
+Crown Heights,neighborhood,8,1.0240410630536751
+Crown Heights,neighborhood,9,1.0133634393088689
+Crown Heights,neighborhood,10,0.9937766585444828
+Crown Heights,neighborhood,11,0.9747101509188992
+Crown Heights,neighborhood,12,0.970468945213056
+DUMBO,neighborhood,1,0.9868906891598871
+DUMBO,neighborhood,2,0.9793161914486566
+DUMBO,neighborhood,3,0.9873268614468865
+DUMBO,neighborhood,4,0.9731351043295365
+DUMBO,neighborhood,5,0.9823783345093501
+DUMBO,neighborhood,6,0.9995421015035151
+DUMBO,neighborhood,7,1.021094770189115
+DUMBO,neighborhood,8,1.0206255250075007
+DUMBO,neighborhood,9,1.0238110365479012
+DUMBO,neighborhood,10,1.0235466643865918
+DUMBO,neighborhood,11,1.0355740277055836
+DUMBO,neighborhood,12,1.0001914656203599
+Ditmas Park,neighborhood,1,0.9698279739522041
+Ditmas Park,neighborhood,2,0.9663311324253752
+Ditmas Park,neighborhood,3,0.9871980000156297
+Ditmas Park,neighborhood,4,0.9866317896873797
+Ditmas Park,neighborhood,5,1.0272977783579158
+Ditmas Park,neighborhood,6,1.027453225876673
+Ditmas Park,neighborhood,7,1.0460341982359391
+Ditmas Park,neighborhood,8,1.129083605355332
+Ditmas Park,neighborhood,9,0.9916635823445641
+Ditmas Park,neighborhood,10,0.9826452509136621
+Ditmas Park,neighborhood,11,0.9618477549020458
+Ditmas Park,neighborhood,12,0.9769372816628387
+Douglaston,neighborhood,1,0.9990600827376739
+Douglaston,neighborhood,2,1.103001600250898
+Douglaston,neighborhood,3,0.9488670755967616
+Douglaston,neighborhood,4,0.9509673517663186
+Douglaston,neighborhood,5,0.9435115821765181
+Douglaston,neighborhood,6,0.9999569094491612
+Douglaston,neighborhood,7,1.0868914142260766
+Douglaston,neighborhood,8,1.1433598028132386
+Douglaston,neighborhood,9,1.0023062945803787
+Douglaston,neighborhood,10,0.9640587444223665
+Douglaston,neighborhood,11,0.9644468209432308
+Douglaston,neighborhood,12,0.957418943066946
+Downtown Brooklyn,neighborhood,1,0.9998074267346672
+Downtown Brooklyn,neighborhood,2,0.9942829804347609
+Downtown Brooklyn,neighborhood,3,0.990882812361682
+Downtown Brooklyn,neighborhood,4,0.9941839516707849
+Downtown Brooklyn,neighborhood,5,0.9973381078972734
+Downtown Brooklyn,neighborhood,6,1.005281830460141
+Downtown Brooklyn,neighborhood,7,1.0181001853536487
+Downtown Brooklyn,neighborhood,8,1.0295845984420355
+Downtown Brooklyn,neighborhood,9,1.0113327611990648
+Downtown Brooklyn,neighborhood,10,1.0016054658921447
+Downtown Brooklyn,neighborhood,11,0.9944621579397048
+Downtown Brooklyn,neighborhood,12,0.9927061109141156
+Dyker Heights,neighborhood,1,0.9800258903350808
+Dyker Heights,neighborhood,2,1.004316217932406
+Dyker Heights,neighborhood,3,0.9865296439433852
+Dyker Heights,neighborhood,4,0.9703904004149424
+Dyker Heights,neighborhood,5,0.977089363445651
+Dyker Heights,neighborhood,6,0.9764343325609912
+Dyker Heights,neighborhood,7,0.9926808976216505
+Dyker Heights,neighborhood,8,1.024706487911632
+Dyker Heights,neighborhood,9,1.0219172283108242
+Dyker Heights,neighborhood,10,1.0274321905667663
+Dyker Heights,neighborhood,11,1.0399883203233171
+Dyker Heights,neighborhood,12,1.0152853422236212
+East Elmhurst,neighborhood,1,0.9926524530860887
+East Elmhurst,neighborhood,2,0.9622883749632581
+East Elmhurst,neighborhood,3,0.9955078994237601
+East Elmhurst,neighborhood,4,1.0088261552903035
+East Elmhurst,neighborhood,5,1.083829645456132
+East Elmhurst,neighborhood,6,1.04511898541718
+East Elmhurst,neighborhood,7,1.009451917680785
+East Elmhurst,neighborhood,8,1.0346011454823663
+East Elmhurst,neighborhood,9,0.9726915772525874
+East Elmhurst,neighborhood,10,1.0281818104610978
+East Elmhurst,neighborhood,11,0.9091037798190482
+East Elmhurst,neighborhood,12,0.9717429589562498
+East Flatbush,neighborhood,1,0.9690030379208543
+East Flatbush,neighborhood,2,0.9855606752153563
+East Flatbush,neighborhood,3,0.9910199713679941
+East Flatbush,neighborhood,4,1.0128411427217072
+East Flatbush,neighborhood,5,1.0375034037092083
+East Flatbush,neighborhood,6,1.0133050717421803
+East Flatbush,neighborhood,7,1.053123320963884
+East Flatbush,neighborhood,8,1.056738159704003
+East Flatbush,neighborhood,9,1.0382363363681637
+East Flatbush,neighborhood,10,0.9675414182900576
+East Flatbush,neighborhood,11,0.9521957176017375
+East Flatbush,neighborhood,12,0.9457101773112724
+East Harlem,neighborhood,1,0.9901578618486263
+East Harlem,neighborhood,2,0.9899590814846454
+East Harlem,neighborhood,3,0.9880604745312503
+East Harlem,neighborhood,4,0.9996114643099627
+East Harlem,neighborhood,5,1.0173410550024327
+East Harlem,neighborhood,6,1.019243407897865
+East Harlem,neighborhood,7,1.0280192722864974
+East Harlem,neighborhood,8,1.01841710079142
+East Harlem,neighborhood,9,1.0015482016072057
+East Harlem,neighborhood,10,0.9939287984862736
+East Harlem,neighborhood,11,0.9793396857298013
+East Harlem,neighborhood,12,0.9860493296307554
+East New York,neighborhood,1,1.0036921000774024
+East New York,neighborhood,2,0.9973042614510637
+East New York,neighborhood,3,0.9669530775914942
+East New York,neighborhood,4,0.9751717670021693
+East New York,neighborhood,5,1.0141110853558317
+East New York,neighborhood,6,1.011363311282671
+East New York,neighborhood,7,1.0151148098698786
+East New York,neighborhood,8,1.0086415397370632
+East New York,neighborhood,9,1.0122779329087745
+East New York,neighborhood,10,1.0169945079722358
+East New York,neighborhood,11,1.0087171837120388
+East New York,neighborhood,12,1.008007999411143
+East Tremont,neighborhood,1,1.0332260013052947
+East Tremont,neighborhood,2,0.9667858911331753
+East Tremont,neighborhood,3,0.9627334798024813
+East Tremont,neighborhood,4,0.9936205183266955
+East Tremont,neighborhood,5,0.978064163046598
+East Tremont,neighborhood,6,0.9908627243766122
+East Tremont,neighborhood,7,0.9640204336633048
+East Tremont,neighborhood,8,1.0138727280842132
+East Tremont,neighborhood,9,1.030648582465773
+East Tremont,neighborhood,10,1.0396358409594626
+East Tremont,neighborhood,11,0.9803919716912919
+East Tremont,neighborhood,12,1.033648547647613
+East Village,neighborhood,1,0.9625810659074582
+East Village,neighborhood,2,0.9709162192475875
+East Village,neighborhood,3,0.9789468522083524
+East Village,neighborhood,4,1.022910537795351
+East Village,neighborhood,5,1.0415742741191059
+East Village,neighborhood,6,1.0384143116537816
+East Village,neighborhood,7,1.0360863760305628
+East Village,neighborhood,8,1.0277054339501956
+East Village,neighborhood,9,1.0174146981911358
+East Village,neighborhood,10,0.997093010567735
+East Village,neighborhood,11,0.9720962548369072
+East Village,neighborhood,12,0.9573147999774493
+Eastchester,neighborhood,1,0.9932160042314641
+Eastchester,neighborhood,2,0.9608659176221451
+Eastchester,neighborhood,3,0.9268677446911783
+Eastchester,neighborhood,4,1.1368845583599811
+Eastchester,neighborhood,5,1.0250823169990522
+Eastchester,neighborhood,6,1.046082744760907
+Eastchester,neighborhood,7,1.0318149771990297
+Eastchester,neighborhood,8,0.9311584162520026
+Eastchester,neighborhood,9,1.0047797634990923
+Eastchester,neighborhood,10,1.0412537819735344
+Eastchester,neighborhood,11,1.0221874479543143
+Eastchester,neighborhood,12,1.012561075503165
+Edenwald,neighborhood,1,0.9897058523621038
+Edenwald,neighborhood,2,1.0370482423774046
+Edenwald,neighborhood,3,0.9426966927319328
+Edenwald,neighborhood,4,1.027324704704393
+Edenwald,neighborhood,5,1.0563622572054736
+Edenwald,neighborhood,6,1.0215446891736897
+Edenwald,neighborhood,7,0.9901692552966749
+Edenwald,neighborhood,8,1.016845563056468
+Edenwald,neighborhood,9,0.9812309335567286
+Edenwald,neighborhood,10,0.9832228728244865
+Edenwald,neighborhood,11,0.9255940732029374
+Edenwald,neighborhood,12,1.0448477387323343
+Elmhurst,neighborhood,1,0.9887936265910948
+Elmhurst,neighborhood,2,1.0145660286044862
+Elmhurst,neighborhood,3,1.016318041012981
+Elmhurst,neighborhood,4,1.0119473812714117
+Elmhurst,neighborhood,5,1.0159438450338212
+Elmhurst,neighborhood,6,1.0044684275275866
+Elmhurst,neighborhood,7,0.9947594461363487
+Elmhurst,neighborhood,8,0.987836185126686
+Elmhurst,neighborhood,9,0.9978887367639305
+Elmhurst,neighborhood,10,1.0105836337156755
+Elmhurst,neighborhood,11,1.0000747372329446
+Elmhurst,neighborhood,12,0.9785996317506991
+Financial District,neighborhood,1,0.9866414955547215
+Financial District,neighborhood,2,0.9966800555098123
+Financial District,neighborhood,3,0.9838832868633367
+Financial District,neighborhood,4,0.9903134314026717
+Financial District,neighborhood,5,0.9957273005380584
+Financial District,neighborhood,6,1.005266183807569
+Financial District,neighborhood,7,1.0137304131839961
+Financial District,neighborhood,8,1.0140417664805985
+Financial District,neighborhood,9,1.0186307909790508
+Financial District,neighborhood,10,1.0131337632454194
+Financial District,neighborhood,11,1.0001171448224657
+Financial District,neighborhood,12,0.9881422333251657
+Flatbush,neighborhood,1,0.9885000322301717
+Flatbush,neighborhood,2,0.9808318018806893
+Flatbush,neighborhood,3,0.9881768030546649
+Flatbush,neighborhood,4,1.0130962449584733
+Flatbush,neighborhood,5,1.022950039890799
+Flatbush,neighborhood,6,1.039234732719956
+Flatbush,neighborhood,7,1.0310462403744143
+Flatbush,neighborhood,8,1.0095157224431253
+Flatbush,neighborhood,9,0.9858939478724491
+Flatbush,neighborhood,10,0.9856790998539472
+Flatbush,neighborhood,11,0.9788422236171375
+Flatbush,neighborhood,12,0.9828990430339472
+Flatiron,neighborhood,1,0.978484110844569
+Flatiron,neighborhood,2,0.9874086497788395
+Flatiron,neighborhood,3,0.9816431788394347
+Flatiron,neighborhood,4,0.9907212419035765
+Flatiron,neighborhood,5,1.0137638335282069
+Flatiron,neighborhood,6,1.0202349231845693
+Flatiron,neighborhood,7,1.0194369638830125
+Flatiron,neighborhood,8,1.0240729424506902
+Flatiron,neighborhood,9,1.0345673132841222
+Flatiron,neighborhood,10,1.0066123635837103
+Flatiron,neighborhood,11,0.9816214404274006
+Flatiron,neighborhood,12,0.9737506855052457
+Flatlands,neighborhood,1,0.9249412474428672
+Flatlands,neighborhood,2,0.9164009118083446
+Flatlands,neighborhood,3,0.9733971954901192
+Flatlands,neighborhood,4,1.06372085634404
+Flatlands,neighborhood,5,1.007188969868374
+Flatlands,neighborhood,6,1.1020776127963396
+Flatlands,neighborhood,7,1.0647524332471472
+Flatlands,neighborhood,8,1.0471385267970816
+Flatlands,neighborhood,9,0.9599813866060557
+Flatlands,neighborhood,10,0.9599965741515165
+Flatlands,neighborhood,11,0.9835201104187087
+Flatlands,neighborhood,12,0.967527562822015
+Flushing,neighborhood,1,0.9813591284610708
+Flushing,neighborhood,2,0.9823369792336897
+Flushing,neighborhood,3,0.9857986151354766
+Flushing,neighborhood,4,1.014661803061032
+Flushing,neighborhood,5,1.0058185669883548
+Flushing,neighborhood,6,1.0213456067715685
+Flushing,neighborhood,7,1.0213974611028191
+Flushing,neighborhood,8,1.0141786655119027
+Flushing,neighborhood,9,1.0217312098157965
+Flushing,neighborhood,10,0.9886961970919534
+Flushing,neighborhood,11,0.981277225978605
+Flushing,neighborhood,12,0.9933700818904886
+Fordham,neighborhood,1,0.9639663208774284
+Fordham,neighborhood,2,0.9877269854853346
+Fordham,neighborhood,3,0.9926548887634146
+Fordham,neighborhood,4,1.0284890025025013
+Fordham,neighborhood,5,1.0512287869557166
+Fordham,neighborhood,6,1.0035427320502883
+Fordham,neighborhood,7,1.0002661624228655
+Fordham,neighborhood,8,1.0041171964164683
+Fordham,neighborhood,9,1.0222828105630357
+Fordham,neighborhood,10,1.0125443094055826
+Fordham,neighborhood,11,0.9938341158127757
+Fordham,neighborhood,12,0.9908876174056651
+Forest Hills,neighborhood,1,0.9933947721476785
+Forest Hills,neighborhood,2,0.9873185466968326
+Forest Hills,neighborhood,3,0.9734282292314621
+Forest Hills,neighborhood,4,0.9816290131291935
+Forest Hills,neighborhood,5,0.9891403633335298
+Forest Hills,neighborhood,6,0.9881997574238793
+Forest Hills,neighborhood,7,1.0228018053434567
+Forest Hills,neighborhood,8,1.0422861807532102
+Forest Hills,neighborhood,9,1.0381217552085533
+Forest Hills,neighborhood,10,1.0125711278403031
+Forest Hills,neighborhood,11,0.991822714187379
+Forest Hills,neighborhood,12,0.9978868602064331
+Fort Greene,neighborhood,1,0.9708481887310286
+Fort Greene,neighborhood,2,0.977506804113452
+Fort Greene,neighborhood,3,1.0015518478753513
+Fort Greene,neighborhood,4,1.0197530485347266
+Fort Greene,neighborhood,5,1.009864236783182
+Fort Greene,neighborhood,6,1.0178224995509941
+Fort Greene,neighborhood,7,1.020670556846714
+Fort Greene,neighborhood,8,1.0204027711283117
+Fort Greene,neighborhood,9,1.0137325408132287
+Fort Greene,neighborhood,10,1.002450031065937
+Fort Greene,neighborhood,11,0.9924469912275788
+Fort Greene,neighborhood,12,0.9812037610282519
+Fresh Meadows,neighborhood,1,1.0901085653708995
+Fresh Meadows,neighborhood,2,0.995579370891785
+Fresh Meadows,neighborhood,3,0.9537800105693602
+Fresh Meadows,neighborhood,4,0.9528780092943264
+Fresh Meadows,neighborhood,5,1.0376266128585478
+Fresh Meadows,neighborhood,6,0.9949884026435638
+Fresh Meadows,neighborhood,7,1.0154917606094147
+Fresh Meadows,neighborhood,8,1.0886351646748984
+Fresh Meadows,neighborhood,9,0.9210699456704649
+Fresh Meadows,neighborhood,10,1.0866602229437086
+Fresh Meadows,neighborhood,11,0.9106151347575843
+Fresh Meadows,neighborhood,12,0.9823428885707401
+Gerritsen Beach,neighborhood,1,1.0628645754404002
+Gerritsen Beach,neighborhood,2,0.811787570262259
+Gerritsen Beach,neighborhood,3,0.7638607710611718
+Gerritsen Beach,neighborhood,4,0.93065367609259
+Gerritsen Beach,neighborhood,5,0.9277578173246684
+Gerritsen Beach,neighborhood,6,1.134298490914565
+Gerritsen Beach,neighborhood,7,0.9021054486653934
+Gerritsen Beach,neighborhood,8,1.0517626717498687
+Gerritsen Beach,neighborhood,9,1.0608293628678016
+Gerritsen Beach,neighborhood,10,1.016430987618504
+Gerritsen Beach,neighborhood,11,1.0690846561257084
+Gerritsen Beach,neighborhood,12,1.0956500544468037
+Glen Oaks,neighborhood,1,0.926198705851718
+Glen Oaks,neighborhood,2,0.9400687508374012
+Glen Oaks,neighborhood,3,0.9907020368710235
+Glen Oaks,neighborhood,4,1.0065073063773629
+Glen Oaks,neighborhood,5,1.022166383409885
+Glen Oaks,neighborhood,6,1.0285377012064252
+Glen Oaks,neighborhood,7,1.041764609690339
+Glen Oaks,neighborhood,8,1.127733147180975
+Glen Oaks,neighborhood,9,1.0661491150525702
+Glen Oaks,neighborhood,10,0.9833442962888629
+Glen Oaks,neighborhood,11,0.9678423518681801
+Glen Oaks,neighborhood,12,0.9206796420683153
+Glendale,neighborhood,1,0.9840401476825843
+Glendale,neighborhood,2,0.9768827702377241
+Glendale,neighborhood,3,0.9749501384589456
+Glendale,neighborhood,4,1.0011334248075834
+Glendale,neighborhood,5,1.0576414624200587
+Glendale,neighborhood,6,0.998623286551453
+Glendale,neighborhood,7,1.0088622047842641
+Glendale,neighborhood,8,0.978359363723584
+Glendale,neighborhood,9,1.0651723557775357
+Glendale,neighborhood,10,1.014889785634342
+Glendale,neighborhood,11,0.9685334769869406
+Glendale,neighborhood,12,0.9600357673304283
+Gowanus,neighborhood,1,0.9752185283767345
+Gowanus,neighborhood,2,0.9866008547159956
+Gowanus,neighborhood,3,0.9817547225200499
+Gowanus,neighborhood,4,0.9853321006996945
+Gowanus,neighborhood,5,1.0104088499005688
+Gowanus,neighborhood,6,1.0132044781526612
+Gowanus,neighborhood,7,1.0245308611278685
+Gowanus,neighborhood,8,1.0280256249407274
+Gowanus,neighborhood,9,1.0049302109383487
+Gowanus,neighborhood,10,1.0220094532267785
+Gowanus,neighborhood,11,0.996983211304305
+Gowanus,neighborhood,12,1.0072938343772013
+Gramercy Park,neighborhood,1,1.001111415505085
+Gramercy Park,neighborhood,2,0.9985128375191884
+Gramercy Park,neighborhood,3,0.9885344165052725
+Gramercy Park,neighborhood,4,0.9939802055635042
+Gramercy Park,neighborhood,5,1.0005966104908834
+Gramercy Park,neighborhood,6,1.002074111653161
+Gramercy Park,neighborhood,7,1.000780435884963
+Gramercy Park,neighborhood,8,0.9893321654993921
+Gramercy Park,neighborhood,9,1.0228512079087904
+Gramercy Park,neighborhood,10,1.0074009104571169
+Gramercy Park,neighborhood,11,1.0007675608276387
+Gramercy Park,neighborhood,12,1.0023500745247351
+Gravesend,neighborhood,1,1.0139005548813198
+Gravesend,neighborhood,2,1.0048199032954848
+Gravesend,neighborhood,3,0.9990242525196183
+Gravesend,neighborhood,4,1.0016950541225
+Gravesend,neighborhood,5,1.0070802428589491
+Gravesend,neighborhood,6,1.0185713105498782
+Gravesend,neighborhood,7,1.0100604749402657
+Gravesend,neighborhood,8,0.99276433349837
+Gravesend,neighborhood,9,1.0067996768716307
+Gravesend,neighborhood,10,0.9874848772093159
+Gravesend,neighborhood,11,1.0010248162629045
+Gravesend,neighborhood,12,0.9896815528973425
+Greenpoint,neighborhood,1,0.9563414212111577
+Greenpoint,neighborhood,2,0.9758542338675124
+Greenpoint,neighborhood,3,0.9718307032934457
+Greenpoint,neighborhood,4,0.998598569644169
+Greenpoint,neighborhood,5,1.0127593570304434
+Greenpoint,neighborhood,6,1.0277172373849723
+Greenpoint,neighborhood,7,1.0277815281848055
+Greenpoint,neighborhood,8,1.0374092366392387
+Greenpoint,neighborhood,9,1.0198777171273103
+Greenpoint,neighborhood,10,1.0206191184032352
+Greenpoint,neighborhood,11,0.9929633862856422
+Greenpoint,neighborhood,12,0.98376227054946
+Greenwich Village,neighborhood,1,1.0175240109886852
+Greenwich Village,neighborhood,2,1.000495656420789
+Greenwich Village,neighborhood,3,0.9799430359114197
+Greenwich Village,neighborhood,4,0.9758743355525354
+Greenwich Village,neighborhood,5,0.981153073905939
+Greenwich Village,neighborhood,6,0.9735123024545552
+Greenwich Village,neighborhood,7,0.9637487891237988
+Greenwich Village,neighborhood,8,0.9907855025642675
+Greenwich Village,neighborhood,9,1.0333396424408627
+Greenwich Village,neighborhood,10,1.041052845904694
+Greenwich Village,neighborhood,11,1.0254657602197144
+Greenwich Village,neighborhood,12,1.0261422476235067
+Greenwood,neighborhood,1,0.9681078068611665
+Greenwood,neighborhood,2,0.9530420603360414
+Greenwood,neighborhood,3,0.9707435666275481
+Greenwood,neighborhood,4,1.001976395907192
+Greenwood,neighborhood,5,1.0310957921928132
+Greenwood,neighborhood,6,1.0212056049051716
+Greenwood,neighborhood,7,1.0141809146691363
+Greenwood,neighborhood,8,1.0426724648892387
+Greenwood,neighborhood,9,1.0275645384859835
+Greenwood,neighborhood,10,1.0275375765676695
+Greenwood,neighborhood,11,1.0085883981455417
+Greenwood,neighborhood,12,0.964733966577006
+Hamilton Heights,neighborhood,1,0.9884823016022608
+Hamilton Heights,neighborhood,2,0.9803303368827017
+Hamilton Heights,neighborhood,3,0.9736494016701837
+Hamilton Heights,neighborhood,4,0.9755137929989026
+Hamilton Heights,neighborhood,5,0.9960511772435322
+Hamilton Heights,neighborhood,6,1.0201785765034475
+Hamilton Heights,neighborhood,7,1.0228858337466629
+Hamilton Heights,neighborhood,8,1.0152588615441718
+Hamilton Heights,neighborhood,9,1.0281693812624235
+Hamilton Heights,neighborhood,10,1.011469168165882
+Hamilton Heights,neighborhood,11,1.0028664882893668
+Hamilton Heights,neighborhood,12,0.9987794912261239
+Highbridge,neighborhood,1,0.9829356977050131
+Highbridge,neighborhood,2,1.0324513901129273
+Highbridge,neighborhood,3,0.9896597326260073
+Highbridge,neighborhood,4,0.9886414740862937
+Highbridge,neighborhood,5,0.9830855773852002
+Highbridge,neighborhood,6,0.9834694513992491
+Highbridge,neighborhood,7,0.9958821428409237
+Highbridge,neighborhood,8,1.0153738966085384
+Highbridge,neighborhood,9,1.0206036597830452
+Highbridge,neighborhood,10,1.0098610383538613
+Highbridge,neighborhood,11,0.9957775493132933
+Highbridge,neighborhood,12,0.995142621340068
+Hillcrest,neighborhood,1,1.0010253408457999
+Hillcrest,neighborhood,2,1.0228504691343319
+Hillcrest,neighborhood,3,0.9975691548512473
+Hillcrest,neighborhood,4,0.9306510497370589
+Hillcrest,neighborhood,5,0.8841881041825489
+Hillcrest,neighborhood,6,1.011309132521543
+Hillcrest,neighborhood,7,1.0935043936899917
+Hillcrest,neighborhood,8,1.1163026406613186
+Hillcrest,neighborhood,9,1.010980803238986
+Hillcrest,neighborhood,10,0.9083611849980667
+Hillcrest,neighborhood,11,1.0333213756725022
+Hillcrest,neighborhood,12,1.0423451457043267
+Hollis,neighborhood,1,1.0102529175283916
+Hollis,neighborhood,2,1.022751337526795
+Hollis,neighborhood,3,1.1033339181458386
+Hollis,neighborhood,4,1.0575302133889464
+Hollis,neighborhood,5,0.962385944958855
+Hollis,neighborhood,6,0.9472251665917939
+Hollis,neighborhood,7,0.9337950669745616
+Hollis,neighborhood,8,0.9297036458879209
+Hollis,neighborhood,9,0.9508596602405919
+Hollis,neighborhood,10,1.0309505880784462
+Hollis,neighborhood,11,1.0431065672323765
+Hollis,neighborhood,12,0.9832759833691459
+Howard Beach,neighborhood,1,0.9660856349656753
+Howard Beach,neighborhood,2,0.9437466816116027
+Howard Beach,neighborhood,3,0.9833414614671605
+Howard Beach,neighborhood,4,0.9937894179464017
+Howard Beach,neighborhood,5,1.009159820064992
+Howard Beach,neighborhood,6,0.9880904928667792
+Howard Beach,neighborhood,7,0.9616882161840312
+Howard Beach,neighborhood,8,1.004139775946638
+Howard Beach,neighborhood,9,1.0557208796546662
+Howard Beach,neighborhood,10,1.1031645529717482
+Howard Beach,neighborhood,11,1.0599345294030658
+Howard Beach,neighborhood,12,0.9446629928152318
+Hunts Point,neighborhood,1,1.027971302588851
+Hunts Point,neighborhood,2,0.9107623061577493
+Hunts Point,neighborhood,3,0.9290914666463458
+Hunts Point,neighborhood,4,1.0244441962251665
+Hunts Point,neighborhood,5,0.9413192881025041
+Hunts Point,neighborhood,6,1.0193267741140863
+Hunts Point,neighborhood,7,0.9538489293816618
+Hunts Point,neighborhood,8,0.9944972724430426
+Hunts Point,neighborhood,9,1.0083622194981279
+Hunts Point,neighborhood,10,1.0007667865556447
+Hunts Point,neighborhood,11,1.151288943402451
+Hunts Point,neighborhood,12,1.0728904191003752
+Inwood,neighborhood,1,1.0022175791590164
+Inwood,neighborhood,2,0.9849720497587329
+Inwood,neighborhood,3,0.9811101161489394
+Inwood,neighborhood,4,1.0153780475482503
+Inwood,neighborhood,5,1.0125440249871491
+Inwood,neighborhood,6,1.0034456382522738
+Inwood,neighborhood,7,1.007553728238461
+Inwood,neighborhood,8,1.0109682373691338
+Inwood,neighborhood,9,1.019250339132318
+Inwood,neighborhood,10,1.0102215868444764
+Inwood,neighborhood,11,0.9956614054123872
+Inwood,neighborhood,12,0.9926380192461861
+Jackson Heights,neighborhood,1,0.996888314143899
+Jackson Heights,neighborhood,2,0.9958000819365453
+Jackson Heights,neighborhood,3,0.9860653130686974
+Jackson Heights,neighborhood,4,0.989178441029346
+Jackson Heights,neighborhood,5,1.0001485471954668
+Jackson Heights,neighborhood,6,1.0075093544676916
+Jackson Heights,neighborhood,7,1.0119142969690398
+Jackson Heights,neighborhood,8,1.0065923426281627
+Jackson Heights,neighborhood,9,1.0035159316048876
+Jackson Heights,neighborhood,10,0.9998674421664002
+Jackson Heights,neighborhood,11,1.010528592459778
+Jackson Heights,neighborhood,12,1.0020596473772756
+Jamaica,neighborhood,1,1.0325780978486532
+Jamaica,neighborhood,2,1.0163927839954001
+Jamaica,neighborhood,3,1.0171103594677047
+Jamaica,neighborhood,4,0.9777681158891948
+Jamaica,neighborhood,5,0.9954768671645271
+Jamaica,neighborhood,6,1.0221539487007893
+Jamaica,neighborhood,7,1.0223939628477898
+Jamaica,neighborhood,8,0.9959733886101785
+Jamaica,neighborhood,9,0.9814359468108467
+Jamaica,neighborhood,10,0.9934936194002785
+Jamaica,neighborhood,11,0.9973997241481996
+Jamaica,neighborhood,12,0.9810881616447877
+Jamaica Estates,neighborhood,1,1.0006653387464535
+Jamaica Estates,neighborhood,2,0.98973055905961
+Jamaica Estates,neighborhood,3,0.9963971138520284
+Jamaica Estates,neighborhood,4,0.9604307805932347
+Jamaica Estates,neighborhood,5,0.9439280402781626
+Jamaica Estates,neighborhood,6,1.1032400362343846
+Jamaica Estates,neighborhood,7,0.9999786767334918
+Jamaica Estates,neighborhood,8,1.0830454557238751
+Jamaica Estates,neighborhood,9,1.0091694938916413
+Jamaica Estates,neighborhood,10,0.95842825094957
+Jamaica Estates,neighborhood,11,0.9586343978756486
+Jamaica Estates,neighborhood,12,0.9850514823490156
+Jamaica Hills,neighborhood,1,0.9550625946069055
+Jamaica Hills,neighborhood,2,0.9978893127249833
+Jamaica Hills,neighborhood,3,0.900460511104536
+Jamaica Hills,neighborhood,4,1.015316154308613
+Jamaica Hills,neighborhood,5,0.9845328459011996
+Jamaica Hills,neighborhood,6,1.0226890954312349
+Jamaica Hills,neighborhood,7,1.0288480129816995
+Jamaica Hills,neighborhood,8,1.0368037617284023
+Jamaica Hills,neighborhood,9,1.0133762020586992
+Jamaica Hills,neighborhood,10,1.0840927454633857
+Jamaica Hills,neighborhood,11,1.0165152052115867
+Jamaica Hills,neighborhood,12,0.9331859131983973
+Kensington,neighborhood,1,0.9711444612757723
+Kensington,neighborhood,2,0.978605521482193
+Kensington,neighborhood,3,1.0043006221378963
+Kensington,neighborhood,4,1.0030461052923956
+Kensington,neighborhood,5,1.0154869877372485
+Kensington,neighborhood,6,1.012867797765188
+Kensington,neighborhood,7,1.01303736914892
+Kensington,neighborhood,8,1.0247533632511534
+Kensington,neighborhood,9,1.0243841093518558
+Kensington,neighborhood,10,1.0048693777499085
+Kensington,neighborhood,11,1.0012581934293743
+Kensington,neighborhood,12,0.971190524603335
+Kew Gardens,neighborhood,1,1.00145821944663
+Kew Gardens,neighborhood,2,0.9738611560880506
+Kew Gardens,neighborhood,3,0.9683618400659741
+Kew Gardens,neighborhood,4,0.9660292189982848
+Kew Gardens,neighborhood,5,0.9735598679925168
+Kew Gardens,neighborhood,6,1.0134143138413143
+Kew Gardens,neighborhood,7,0.9984700770698447
+Kew Gardens,neighborhood,8,1.0393328756538431
+Kew Gardens,neighborhood,9,1.0582848436615853
+Kew Gardens,neighborhood,10,1.0310442139756422
+Kew Gardens,neighborhood,11,0.9915302952596816
+Kew Gardens,neighborhood,12,0.9983770995055568
+Kew Gardens Hills,neighborhood,1,0.9783208700387516
+Kew Gardens Hills,neighborhood,2,0.9888071072480608
+Kew Gardens Hills,neighborhood,3,0.9562329077181178
+Kew Gardens Hills,neighborhood,4,0.9921902098110125
+Kew Gardens Hills,neighborhood,5,1.0246675927521502
+Kew Gardens Hills,neighborhood,6,1.0360941901510947
+Kew Gardens Hills,neighborhood,7,0.9921054558264046
+Kew Gardens Hills,neighborhood,8,1.0260107383568686
+Kew Gardens Hills,neighborhood,9,1.0182130944414616
+Kew Gardens Hills,neighborhood,10,1.0234820100717428
+Kew Gardens Hills,neighborhood,11,1.0206442693802908
+Kew Gardens Hills,neighborhood,12,0.9732862884538809
+Kingsbridge,neighborhood,1,0.9639251301809384
+Kingsbridge,neighborhood,2,0.9958131095658614
+Kingsbridge,neighborhood,3,1.0407417322474906
+Kingsbridge,neighborhood,4,1.0239973383944334
+Kingsbridge,neighborhood,5,1.0454182045316485
+Kingsbridge,neighborhood,6,1.0159682356152966
+Kingsbridge,neighborhood,7,0.9873645967632776
+Kingsbridge,neighborhood,8,1.0320416016260685
+Kingsbridge,neighborhood,9,1.00750277547581
+Kingsbridge,neighborhood,10,0.9762236429134826
+Kingsbridge,neighborhood,11,0.9725284070579393
+Kingsbridge,neighborhood,12,0.947223481001276
+Laconia,neighborhood,1,1.0288639697048423
+Laconia,neighborhood,2,0.89390322885852
+Laconia,neighborhood,3,1.0601687381518403
+Laconia,neighborhood,4,1.0139158265177617
+Laconia,neighborhood,5,1.0745966184631437
+Laconia,neighborhood,6,1.0116197047839066
+Laconia,neighborhood,7,0.934812662973855
+Laconia,neighborhood,8,0.8510313041797938
+Laconia,neighborhood,9,1.009455663827534
+Laconia,neighborhood,10,0.98239929936431
+Laconia,neighborhood,11,1.0763439067771619
+Laconia,neighborhood,12,1.0732612798248986
+Laurelton,neighborhood,1,0.9735939512876501
+Laurelton,neighborhood,2,0.9186826604278787
+Laurelton,neighborhood,3,0.9555814506593011
+Laurelton,neighborhood,4,1.0524798643270978
+Laurelton,neighborhood,5,1.0009805178148394
+Laurelton,neighborhood,6,1.13981612896798
+Laurelton,neighborhood,7,1.0863166252582412
+Laurelton,neighborhood,8,0.9536769440882173
+Laurelton,neighborhood,9,1.0458429633706798
+Laurelton,neighborhood,10,0.9825728013069536
+Laurelton,neighborhood,11,1.0546422245573197
+Laurelton,neighborhood,12,0.9159639780661603
+Little Italy,neighborhood,1,0.9755269047294494
+Little Italy,neighborhood,2,0.9906895984328311
+Little Italy,neighborhood,3,1.0225696397535584
+Little Italy,neighborhood,4,1.0279757207431295
+Little Italy,neighborhood,5,0.9795159753413536
+Little Italy,neighborhood,6,0.9638663460633656
+Little Italy,neighborhood,7,0.9938419067824017
+Little Italy,neighborhood,8,1.0250715449068968
+Little Italy,neighborhood,9,1.0247394799886902
+Little Italy,neighborhood,10,1.0022681194203304
+Little Italy,neighborhood,11,1.0060513821845636
+Little Italy,neighborhood,12,1.0050125904618417
+Little Neck,neighborhood,1,0.9351828326573087
+Little Neck,neighborhood,2,0.9763422399153955
+Little Neck,neighborhood,3,1.0080460106005298
+Little Neck,neighborhood,4,0.9951383656255527
+Little Neck,neighborhood,5,1.0200082150166931
+Little Neck,neighborhood,6,1.0381816197127056
+Little Neck,neighborhood,7,1.0562836913974714
+Little Neck,neighborhood,8,0.9677986762210149
+Little Neck,neighborhood,9,0.9728838794510821
+Little Neck,neighborhood,10,1.0471918231083999
+Little Neck,neighborhood,11,1.056916756951521
+Little Neck,neighborhood,12,0.9537879530620202
+Long Island City,neighborhood,1,0.9789540721935002
+Long Island City,neighborhood,2,0.9839479962994375
+Long Island City,neighborhood,3,0.9880059282463247
+Long Island City,neighborhood,4,0.998071881981023
+Long Island City,neighborhood,5,1.0099795119628505
+Long Island City,neighborhood,6,1.0126858447492875
+Long Island City,neighborhood,7,1.0157456294335079
+Long Island City,neighborhood,8,1.0169496262963569
+Long Island City,neighborhood,9,1.0188474450300722
+Long Island City,neighborhood,10,1.0063527126343146
+Long Island City,neighborhood,11,0.9947857838334662
+Long Island City,neighborhood,12,0.9906351533500684
+Longwood,neighborhood,1,1.0219352461986613
+Longwood,neighborhood,2,1.0467948681227865
+Longwood,neighborhood,3,0.9919790949246038
+Longwood,neighborhood,4,0.9715492572267111
+Longwood,neighborhood,5,0.9602097654231051
+Longwood,neighborhood,6,0.923926676711974
+Longwood,neighborhood,7,0.9844964143875988
+Longwood,neighborhood,8,1.0114593345142269
+Longwood,neighborhood,9,1.0757527850173823
+Longwood,neighborhood,10,0.9537765420617826
+Longwood,neighborhood,11,1.0002683021753995
+Longwood,neighborhood,12,1.0390608762518556
+Lower East Side,neighborhood,1,0.9807958085791988
+Lower East Side,neighborhood,2,0.9962271037943106
+Lower East Side,neighborhood,3,0.9973003820924046
+Lower East Side,neighborhood,4,1.0123799314301316
+Lower East Side,neighborhood,5,1.0117793139438251
+Lower East Side,neighborhood,6,1.0147078896396637
+Lower East Side,neighborhood,7,1.014329702423238
+Lower East Side,neighborhood,8,1.0191426121965583
+Lower East Side,neighborhood,9,1.0228289312859773
+Lower East Side,neighborhood,10,0.9956323856368574
+Lower East Side,neighborhood,11,0.9834118793928979
+Lower East Side,neighborhood,12,0.9733539500083531
+Manhattan,borough,1,0.9868359123735753
+Manhattan,borough,2,0.9929062113225207
+Manhattan,borough,3,0.9937485511981411
+Manhattan,borough,4,1.0050580151176616
+Manhattan,borough,5,1.011872644148829
+Manhattan,borough,6,1.0100418386784336
+Manhattan,borough,7,1.0063248852271134
+Manhattan,borough,8,1.0073024263472166
+Manhattan,borough,9,1.012399507618467
+Manhattan,borough,10,1.0026656431584093
+Manhattan,borough,11,0.9929947825846223
+Manhattan,borough,12,0.9899720789274447
+Manhattan Beach,neighborhood,1,0.962466367243433
+Manhattan Beach,neighborhood,2,1.1443321863675542
+Manhattan Beach,neighborhood,3,1.0220685068965076
+Manhattan Beach,neighborhood,4,0.8222244605891352
+Manhattan Beach,neighborhood,5,0.8617774332596759
+Manhattan Beach,neighborhood,6,0.9874531877253857
+Manhattan Beach,neighborhood,7,0.8313694878266961
+Manhattan Beach,neighborhood,8,1.0492567351553843
+Manhattan Beach,neighborhood,9,0.8594001038556792
+Manhattan Beach,neighborhood,10,0.8820134421641593
+Manhattan Beach,neighborhood,11,1.1844515862274878
+Manhattan Beach,neighborhood,12,1.1639080159844453
+Marble Hill,neighborhood,1,0.9580563662323514
+Marble Hill,neighborhood,2,0.9824373843253447
+Marble Hill,neighborhood,3,1.009170833451702
+Marble Hill,neighborhood,4,1.0430896958341465
+Marble Hill,neighborhood,5,0.9880995369952508
+Marble Hill,neighborhood,6,0.9998248565615128
+Marble Hill,neighborhood,7,1.0243970005854939
+Marble Hill,neighborhood,8,1.0366523127386125
+Marble Hill,neighborhood,9,0.9960967655858788
+Marble Hill,neighborhood,10,1.020413684635751
+Marble Hill,neighborhood,11,0.9846481373275119
+Marble Hill,neighborhood,12,0.9860579302718628
+Marine Park,neighborhood,1,0.9900650276239943
+Marine Park,neighborhood,2,0.9997218488030026
+Marine Park,neighborhood,3,0.9651789767717801
+Marine Park,neighborhood,4,0.9614767942385768
+Marine Park,neighborhood,5,0.9511814635813006
+Marine Park,neighborhood,6,0.9996528465829072
+Marine Park,neighborhood,7,1.0004474308588116
+Marine Park,neighborhood,8,1.0178374356958089
+Marine Park,neighborhood,9,1.021661389535
+Marine Park,neighborhood,10,1.0672441410801905
+Marine Park,neighborhood,11,1.025548693168996
+Marine Park,neighborhood,12,1.0152575444267327
+Maspeth,neighborhood,1,0.9872475000238558
+Maspeth,neighborhood,2,0.9992421755699812
+Maspeth,neighborhood,3,0.9804836098330632
+Maspeth,neighborhood,4,1.0059381172712019
+Maspeth,neighborhood,5,1.015223288304741
+Maspeth,neighborhood,6,1.0239628282368627
+Maspeth,neighborhood,7,1.0207280648334771
+Maspeth,neighborhood,8,1.0016025768378412
+Maspeth,neighborhood,9,1.0083151659609022
+Maspeth,neighborhood,10,0.9942858763111292
+Maspeth,neighborhood,11,0.9930733630389029
+Maspeth,neighborhood,12,0.9840064027219971
+Melrose,neighborhood,1,1.0218846779680446
+Melrose,neighborhood,2,0.9251959871431096
+Melrose,neighborhood,3,1.00586542244888
+Melrose,neighborhood,4,1.0108557662566242
+Melrose,neighborhood,5,0.9750648552351736
+Melrose,neighborhood,6,0.9954639896373211
+Melrose,neighborhood,7,0.9821398992795304
+Melrose,neighborhood,8,1.002803014242397
+Melrose,neighborhood,9,1.0351116645245655
+Melrose,neighborhood,10,1.0207618004057253
+Melrose,neighborhood,11,0.9960792930110518
+Melrose,neighborhood,12,0.9804627910921104
+Middle Village,neighborhood,1,0.9827597189330419
+Middle Village,neighborhood,2,1.0169997680496656
+Middle Village,neighborhood,3,0.997387466580807
+Middle Village,neighborhood,4,0.9980301599227401
+Middle Village,neighborhood,5,1.012448482785561
+Middle Village,neighborhood,6,0.9905818414552389
+Middle Village,neighborhood,7,0.9958911409107011
+Middle Village,neighborhood,8,1.0207541899435095
+Middle Village,neighborhood,9,1.036249225212222
+Middle Village,neighborhood,10,1.0145669614379722
+Middle Village,neighborhood,11,0.9938290319686837
+Middle Village,neighborhood,12,0.9675736922872956
+Midtown,neighborhood,1,0.997613845647465
+Midtown,neighborhood,2,1.0003490005238578
+Midtown,neighborhood,3,0.9984090553328551
+Midtown,neighborhood,4,0.9943292862313764
+Midtown,neighborhood,5,1.0222393189576853
+Midtown,neighborhood,6,0.9992583265151995
+Midtown,neighborhood,7,1.0045385949221255
+Midtown,neighborhood,8,0.9990780204185328
+Midtown,neighborhood,9,1.0059835720653918
+Midtown,neighborhood,10,1.000386169939882
+Midtown,neighborhood,11,0.9977593069218478
+Midtown,neighborhood,12,0.986362986560694
+Midtown East,neighborhood,1,0.9843361077787943
+Midtown East,neighborhood,2,0.9943085676505169
+Midtown East,neighborhood,3,0.9936070436174876
+Midtown East,neighborhood,4,1.004102267310895
+Midtown East,neighborhood,5,1.0097492376174184
+Midtown East,neighborhood,6,1.0148581251214834
+Midtown East,neighborhood,7,1.0151694898634518
+Midtown East,neighborhood,8,1.0103718094847256
+Midtown East,neighborhood,9,1.009096092298934
+Midtown East,neighborhood,10,1.0013134598195812
+Midtown East,neighborhood,11,0.9914451201192713
+Midtown East,neighborhood,12,0.9854387886540927
+Midtown South,neighborhood,1,0.9836093181475254
+Midtown South,neighborhood,2,0.9851326167149854
+Midtown South,neighborhood,3,0.9806814440549066
+Midtown South,neighborhood,4,0.9921103549734399
+Midtown South,neighborhood,5,1.0145115266757159
+Midtown South,neighborhood,6,1.021294376107094
+Midtown South,neighborhood,7,1.0145256181053872
+Midtown South,neighborhood,8,1.0204372639190467
+Midtown South,neighborhood,9,1.016735131623153
+Midtown South,neighborhood,10,1.0007728145250114
+Midtown South,neighborhood,11,0.9855603652633976
+Midtown South,neighborhood,12,0.9912010451657167
+Midtown West,neighborhood,1,0.9898627915859424
+Midtown West,neighborhood,2,0.9904686586751391
+Midtown West,neighborhood,3,0.9943498960289375
+Midtown West,neighborhood,4,1.004510649582352
+Midtown West,neighborhood,5,1.0088341898833424
+Midtown West,neighborhood,6,1.0097142877707486
+Midtown West,neighborhood,7,1.0156285069448616
+Midtown West,neighborhood,8,1.0078081428565178
+Midtown West,neighborhood,9,1.008275274852435
+Midtown West,neighborhood,10,1.0044334361882292
+Midtown West,neighborhood,11,0.9905145191532504
+Midtown West,neighborhood,12,0.989433378779046
+Midwood,neighborhood,1,0.9753712963639457
+Midwood,neighborhood,2,0.9752351510643418
+Midwood,neighborhood,3,0.9853385243865069
+Midwood,neighborhood,4,1.0058808688752572
+Midwood,neighborhood,5,1.0294187027668709
+Midwood,neighborhood,6,1.030633462629266
+Midwood,neighborhood,7,1.0151276768944568
+Midwood,neighborhood,8,1.0127530934696902
+Midwood,neighborhood,9,0.9787650698423268
+Midwood,neighborhood,10,0.996504152084397
+Midwood,neighborhood,11,1.002122025782479
+Midwood,neighborhood,12,0.9900200570689976
+Mill Basin,neighborhood,1,1.0216415443775635
+Mill Basin,neighborhood,2,0.872867843165993
+Mill Basin,neighborhood,3,0.8376258231034585
+Mill Basin,neighborhood,4,0.8544427940302893
+Mill Basin,neighborhood,5,0.7846439753483178
+Mill Basin,neighborhood,6,0.7897910468207464
+Mill Basin,neighborhood,7,1.3646662842803141
+Mill Basin,neighborhood,8,1.0376961511107965
+Mill Basin,neighborhood,9,1.1913688081731337
+Mill Basin,neighborhood,10,1.1814130578868243
+Mill Basin,neighborhood,11,1.1956310238491754
+Mill Basin,neighborhood,12,1.0241888542726494
+Morningside Heights,neighborhood,1,0.9786427865608155
+Morningside Heights,neighborhood,2,0.9710070091333205
+Morningside Heights,neighborhood,3,0.9880343878919702
+Morningside Heights,neighborhood,4,1.0128210036833831
+Morningside Heights,neighborhood,5,1.0254530026473476
+Morningside Heights,neighborhood,6,1.0227309940734302
+Morningside Heights,neighborhood,7,1.0304244804480986
+Morningside Heights,neighborhood,8,1.0261204164671025
+Morningside Heights,neighborhood,9,1.0204558868732747
+Morningside Heights,neighborhood,10,0.9927242007002309
+Morningside Heights,neighborhood,11,0.9809504605586636
+Morningside Heights,neighborhood,12,0.9733107367341374
+Morris Heights,neighborhood,1,0.9663574910618933
+Morris Heights,neighborhood,2,0.9531890767016822
+Morris Heights,neighborhood,3,0.960816303881541
+Morris Heights,neighborhood,4,0.9933044999846318
+Morris Heights,neighborhood,5,0.9856831243999198
+Morris Heights,neighborhood,6,1.0913125662626109
+Morris Heights,neighborhood,7,1.0579190228878355
+Morris Heights,neighborhood,8,1.0127264935666267
+Morris Heights,neighborhood,9,0.9750752738218452
+Morris Heights,neighborhood,10,1.0205757532826345
+Morris Heights,neighborhood,11,0.9962518418986817
+Morris Heights,neighborhood,12,1.0098590255421775
+Morris Park,neighborhood,1,0.9407422932231975
+Morris Park,neighborhood,2,0.9588891535316493
+Morris Park,neighborhood,3,0.9629931337943258
+Morris Park,neighborhood,4,1.0098105749408153
+Morris Park,neighborhood,5,1.012212397649839
+Morris Park,neighborhood,6,1.0026655981573198
+Morris Park,neighborhood,7,1.0389675446901672
+Morris Park,neighborhood,8,1.040320485115987
+Morris Park,neighborhood,9,1.0447690676932715
+Morris Park,neighborhood,10,0.9986779784378297
+Morris Park,neighborhood,11,1.0015193026751508
+Morris Park,neighborhood,12,1.0037502975110344
+Morrisania,neighborhood,1,1.026942216185444
+Morrisania,neighborhood,2,1.0369231146762683
+Morrisania,neighborhood,3,1.0386789230919755
+Morrisania,neighborhood,4,0.9982154729538373
+Morrisania,neighborhood,5,1.0111314073749285
+Morrisania,neighborhood,6,0.9827155299204894
+Morrisania,neighborhood,7,1.1085029494817933
+Morrisania,neighborhood,8,0.8530575719206329
+Morrisania,neighborhood,9,0.928120787923897
+Morrisania,neighborhood,10,0.9615565765395984
+Morrisania,neighborhood,11,1.0305410569647169
+Morrisania,neighborhood,12,1.0379549917867852
+Mott Haven,neighborhood,1,1.0055756828266018
+Mott Haven,neighborhood,2,1.0051409990834494
+Mott Haven,neighborhood,3,1.0472555761158189
+Mott Haven,neighborhood,4,0.9761883838775698
+Mott Haven,neighborhood,5,0.9444199026764766
+Mott Haven,neighborhood,6,0.9769332458459773
+Mott Haven,neighborhood,7,1.0153245750330757
+Mott Haven,neighborhood,8,1.0041975908881502
+Mott Haven,neighborhood,9,0.9845862809176865
+Mott Haven,neighborhood,10,1.00244111232239
+Mott Haven,neighborhood,11,1.0254899292309938
+Mott Haven,neighborhood,12,1.023221084201264
+NYC,city,1,0.9787224811863598
+NYC,city,2,0.9795275229858932
+NYC,city,3,0.9814247544212942
+NYC,city,4,1.0036616495469086
+NYC,city,5,1.0127272704951598
+NYC,city,6,1.0199863411685757
+NYC,city,7,1.0240695538966873
+NYC,city,8,1.026721756721079
+NYC,city,9,1.0216852730169526
+NYC,city,10,1.0021333046074836
+NYC,city,11,0.9820998508556781
+NYC,city,12,0.9790245749629771
+Nolita,neighborhood,1,0.9667507841764057
+Nolita,neighborhood,2,0.9707657287219856
+Nolita,neighborhood,3,0.9674014756991764
+Nolita,neighborhood,4,0.9913485066720106
+Nolita,neighborhood,5,1.007071217846961
+Nolita,neighborhood,6,1.0263958457071385
+Nolita,neighborhood,7,1.0338280952023444
+Nolita,neighborhood,8,1.0461257378350548
+Nolita,neighborhood,9,1.024010887045922
+Nolita,neighborhood,10,0.9929476486959731
+Nolita,neighborhood,11,1.003992433574964
+Nolita,neighborhood,12,0.9791916692192132
+North Corona,neighborhood,1,0.9706777860232687
+North Corona,neighborhood,2,0.9332143928608794
+North Corona,neighborhood,3,0.9685180748410736
+North Corona,neighborhood,4,1.044379187449609
+North Corona,neighborhood,5,1.0265763916282578
+North Corona,neighborhood,6,1.0571893502063912
+North Corona,neighborhood,7,1.0486201661460055
+North Corona,neighborhood,8,0.9761489513091245
+North Corona,neighborhood,9,0.9925133608070787
+North Corona,neighborhood,10,0.9969126188200212
+North Corona,neighborhood,11,0.9846491084214811
+North Corona,neighborhood,12,0.9876076954179848
+Norwood,neighborhood,1,1.0233751002105211
+Norwood,neighborhood,2,0.99199298879119
+Norwood,neighborhood,3,0.9759513779995281
+Norwood,neighborhood,4,0.983861855177329
+Norwood,neighborhood,5,0.9926323905420406
+Norwood,neighborhood,6,0.9990552790902072
+Norwood,neighborhood,7,0.991267298561983
+Norwood,neighborhood,8,1.0036788653324389
+Norwood,neighborhood,9,1.0019124889296946
+Norwood,neighborhood,10,1.0363315210449044
+Norwood,neighborhood,11,1.0271216535870613
+Norwood,neighborhood,12,1.0171386655011974
+Oakland Gardens,neighborhood,1,1.0106517718967771
+Oakland Gardens,neighborhood,2,0.9758855944378572
+Oakland Gardens,neighborhood,3,1.0065929218802774
+Oakland Gardens,neighborhood,4,1.029707274613688
+Oakland Gardens,neighborhood,5,1.073718436222356
+Oakland Gardens,neighborhood,6,1.0038263658730349
+Oakland Gardens,neighborhood,7,0.9976967071729591
+Oakland Gardens,neighborhood,8,0.9896279609229109
+Oakland Gardens,neighborhood,9,1.0166151201263591
+Oakland Gardens,neighborhood,10,0.9705955473848369
+Oakland Gardens,neighborhood,11,0.9609466949203302
+Oakland Gardens,neighborhood,12,0.9789907922297293
+Old Mill Basin,neighborhood,1,0.9891245652645093
+Old Mill Basin,neighborhood,2,1.040603702243475
+Old Mill Basin,neighborhood,3,0.938791835333803
+Old Mill Basin,neighborhood,4,0.9528981554836632
+Old Mill Basin,neighborhood,5,0.962989755430035
+Old Mill Basin,neighborhood,6,0.9261549756318799
+Old Mill Basin,neighborhood,7,1.0038255931478244
+Old Mill Basin,neighborhood,8,0.9490202143064288
+Old Mill Basin,neighborhood,9,1.0635845743817258
+Old Mill Basin,neighborhood,10,1.087787802342605
+Old Mill Basin,neighborhood,11,1.09108885722656
+Old Mill Basin,neighborhood,12,0.985532105740994
+Ozone Park,neighborhood,1,1.0493655588190476
+Ozone Park,neighborhood,2,1.0485150620365575
+Ozone Park,neighborhood,3,1.0038123826952128
+Ozone Park,neighborhood,4,1.0469173923282098
+Ozone Park,neighborhood,5,0.8919398066854032
+Ozone Park,neighborhood,6,0.9589847659015194
+Ozone Park,neighborhood,7,0.9249781719988254
+Ozone Park,neighborhood,8,0.9516431124725301
+Ozone Park,neighborhood,9,1.0254263442585567
+Ozone Park,neighborhood,10,0.9865379274166953
+Ozone Park,neighborhood,11,1.0550025215687717
+Ozone Park,neighborhood,12,1.013780216873632
+Park Slope,neighborhood,1,0.9838801053884052
+Park Slope,neighborhood,2,0.9766557084359583
+Park Slope,neighborhood,3,0.9729070625451169
+Park Slope,neighborhood,4,0.985138034796594
+Park Slope,neighborhood,5,1.0077857945442612
+Park Slope,neighborhood,6,1.0184837990758955
+Park Slope,neighborhood,7,1.0171397397607898
+Park Slope,neighborhood,8,1.018296247988614
+Park Slope,neighborhood,9,1.021847460775693
+Park Slope,neighborhood,10,1.026418303432286
+Park Slope,neighborhood,11,1.0020818716787845
+Park Slope,neighborhood,12,0.9847106342923477
+Parkchester,neighborhood,1,0.9920545573949104
+Parkchester,neighborhood,2,1.0146346133564037
+Parkchester,neighborhood,3,0.9619562934255033
+Parkchester,neighborhood,4,1.0203271350506071
+Parkchester,neighborhood,5,0.9782810721769362
+Parkchester,neighborhood,6,0.9860819515917921
+Parkchester,neighborhood,7,0.9809782180469478
+Parkchester,neighborhood,8,1.0069936855956079
+Parkchester,neighborhood,9,1.0322616050895304
+Parkchester,neighborhood,10,1.010693191363391
+Parkchester,neighborhood,11,1.0336495459124038
+Parkchester,neighborhood,12,1.0197621353246429
+Pelham Bay,neighborhood,1,0.9993191616365141
+Pelham Bay,neighborhood,2,1.0231512263234053
+Pelham Bay,neighborhood,3,0.9967746286245193
+Pelham Bay,neighborhood,4,1.0119667739872187
+Pelham Bay,neighborhood,5,1.008670412475908
+Pelham Bay,neighborhood,6,1.019273709955581
+Pelham Bay,neighborhood,7,1.0253639811046302
+Pelham Bay,neighborhood,8,1.018923749969156
+Pelham Bay,neighborhood,9,0.9622165555813289
+Pelham Bay,neighborhood,10,0.9785880395918523
+Pelham Bay,neighborhood,11,0.9804282276100352
+Pelham Bay,neighborhood,12,0.9992234341093377
+Pelham Gardens,neighborhood,1,0.9694353965436836
+Pelham Gardens,neighborhood,2,0.9756119158045327
+Pelham Gardens,neighborhood,3,1.0031596557601627
+Pelham Gardens,neighborhood,4,1.142461122272183
+Pelham Gardens,neighborhood,5,0.8969291594211896
+Pelham Gardens,neighborhood,6,1.0168010417153885
+Pelham Gardens,neighborhood,7,0.9688753704123612
+Pelham Gardens,neighborhood,8,0.9727475682106438
+Pelham Gardens,neighborhood,9,1.0017508887274433
+Pelham Gardens,neighborhood,10,0.9805664415924222
+Pelham Gardens,neighborhood,11,0.9930899448597537
+Pelham Gardens,neighborhood,12,1.0506222944299495
+Pelham Parkway,neighborhood,1,0.9965968926457555
+Pelham Parkway,neighborhood,2,0.9673262616606876
+Pelham Parkway,neighborhood,3,0.9802559264461282
+Pelham Parkway,neighborhood,4,1.0529530618810357
+Pelham Parkway,neighborhood,5,1.047954891153134
+Pelham Parkway,neighborhood,6,1.0308007879079635
+Pelham Parkway,neighborhood,7,0.9999944742648537
+Pelham Parkway,neighborhood,8,0.9636014781015453
+Pelham Parkway,neighborhood,9,0.98277235379658
+Pelham Parkway,neighborhood,10,0.9880485002962404
+Pelham Parkway,neighborhood,11,1.0245745162372455
+Pelham Parkway,neighborhood,12,1.0087484422307034
+Pomonok,neighborhood,1,0.9528086937743244
+Pomonok,neighborhood,2,0.9641729662731396
+Pomonok,neighborhood,3,0.8927696534885655
+Pomonok,neighborhood,4,0.9731827650614826
+Pomonok,neighborhood,5,1.0359631142442356
+Pomonok,neighborhood,6,1.0458285335989639
+Pomonok,neighborhood,7,1.008788233670002
+Pomonok,neighborhood,8,1.0734110120349032
+Pomonok,neighborhood,9,0.9919177769727956
+Pomonok,neighborhood,10,1.0147499337223747
+Pomonok,neighborhood,11,1.0245666032808016
+Pomonok,neighborhood,12,0.9774438161715716
+Port Morris,neighborhood,1,0.9918298076107844
+Port Morris,neighborhood,2,1.0376434559013947
+Port Morris,neighborhood,3,1.0683026930043196
+Port Morris,neighborhood,4,0.9384835884838324
+Port Morris,neighborhood,5,0.9130112821033717
+Port Morris,neighborhood,6,0.9166157435912119
+Port Morris,neighborhood,7,0.8917401789310755
+Port Morris,neighborhood,8,1.033120604489135
+Port Morris,neighborhood,9,1.007866492913813
+Port Morris,neighborhood,10,1.0324680139153377
+Port Morris,neighborhood,11,1.0463902022003986
+Port Morris,neighborhood,12,0.9678442545305921
+Prospect Heights,neighborhood,1,0.9740224658996643
+Prospect Heights,neighborhood,2,0.9966487327360375
+Prospect Heights,neighborhood,3,0.978198328843391
+Prospect Heights,neighborhood,4,1.001369985683694
+Prospect Heights,neighborhood,5,1.0058436760048024
+Prospect Heights,neighborhood,6,1.025403544524663
+Prospect Heights,neighborhood,7,1.0387814868670282
+Prospect Heights,neighborhood,8,1.0270182988734533
+Prospect Heights,neighborhood,9,1.0261372847290817
+Prospect Heights,neighborhood,10,1.004442997425224
+Prospect Heights,neighborhood,11,0.9764618000107625
+Prospect Heights,neighborhood,12,0.9647820883389778
+Prospect Lefferts Gardens,neighborhood,1,0.9643274621787506
+Prospect Lefferts Gardens,neighborhood,2,0.9755021379703913
+Prospect Lefferts Gardens,neighborhood,3,0.9881423306062851
+Prospect Lefferts Gardens,neighborhood,4,1.0118282737387045
+Prospect Lefferts Gardens,neighborhood,5,1.0412348283521227
+Prospect Lefferts Gardens,neighborhood,6,1.0304683836290685
+Prospect Lefferts Gardens,neighborhood,7,1.01583755728461
+Prospect Lefferts Gardens,neighborhood,8,1.0330809363796443
+Prospect Lefferts Gardens,neighborhood,9,1.011021570432991
+Prospect Lefferts Gardens,neighborhood,10,0.989687638020929
+Prospect Lefferts Gardens,neighborhood,11,0.9713176185295316
+Prospect Lefferts Gardens,neighborhood,12,0.9630917566508775
+Prospect Park South,neighborhood,1,1.0140332919076893
+Prospect Park South,neighborhood,2,0.9888886165925906
+Prospect Park South,neighborhood,3,0.9684033778124623
+Prospect Park South,neighborhood,4,0.9905965658306736
+Prospect Park South,neighborhood,5,0.9982103650958979
+Prospect Park South,neighborhood,6,1.0388813832240058
+Prospect Park South,neighborhood,7,1.0659922953295093
+Prospect Park South,neighborhood,8,0.9912780412862839
+Prospect Park South,neighborhood,9,0.9640994130249396
+Prospect Park South,neighborhood,10,1.0058996410613414
+Prospect Park South,neighborhood,11,0.9906240363413287
+Prospect Park South,neighborhood,12,0.9942216716249878
+Queens,borough,1,0.9687800267855364
+Queens,borough,2,0.9837267838568424
+Queens,borough,3,0.9842750376478238
+Queens,borough,4,1.0006887531318804
+Queens,borough,5,1.0142442330831851
+Queens,borough,6,1.0323663521524682
+Queens,borough,7,1.0259411243591807
+Queens,borough,8,1.0311724797884219
+Queens,borough,9,1.0162208466416973
+Queens,borough,10,0.9960947432312441
+Queens,borough,11,0.98224003637654
+Queens,borough,12,0.9746660229535381
+Queens Village,neighborhood,1,0.9822038938044999
+Queens Village,neighborhood,2,1.0246123340077584
+Queens Village,neighborhood,3,0.9676743377771739
+Queens Village,neighborhood,4,0.9890786073244008
+Queens Village,neighborhood,5,0.9647247887088881
+Queens Village,neighborhood,6,0.9804274240482854
+Queens Village,neighborhood,7,1.04566731075933
+Queens Village,neighborhood,8,1.0899891677038267
+Queens Village,neighborhood,9,0.980190651779537
+Queens Village,neighborhood,10,0.9981066582208702
+Queens Village,neighborhood,11,0.9839399461845036
+Queens Village,neighborhood,12,0.9926927322373219
+Red Hook,neighborhood,1,0.9925188450480258
+Red Hook,neighborhood,2,0.9910832152099815
+Red Hook,neighborhood,3,1.0021836800126527
+Red Hook,neighborhood,4,0.9804444306314901
+Red Hook,neighborhood,5,1.0008426152434016
+Red Hook,neighborhood,6,1.003181957915016
+Red Hook,neighborhood,7,1.039128582075016
+Red Hook,neighborhood,8,0.9891800746151991
+Red Hook,neighborhood,9,1.0257491286908853
+Red Hook,neighborhood,10,0.9981914549766704
+Red Hook,neighborhood,11,1.0028816333431578
+Red Hook,neighborhood,12,0.9996333091962694
+Rego Park,neighborhood,1,1.01181753275223
+Rego Park,neighborhood,2,1.0058445305963801
+Rego Park,neighborhood,3,0.9967271829536508
+Rego Park,neighborhood,4,0.9851591961165781
+Rego Park,neighborhood,5,0.9768924860833175
+Rego Park,neighborhood,6,0.9897537267560489
+Rego Park,neighborhood,7,1.0194082947735876
+Rego Park,neighborhood,8,1.0073702867055352
+Rego Park,neighborhood,9,1.01042929895234
+Rego Park,neighborhood,10,1.0105718384592515
+Rego Park,neighborhood,11,0.9976381189070611
+Rego Park,neighborhood,12,0.9982483538085345
+Richmond Hill,neighborhood,1,1.029843566989514
+Richmond Hill,neighborhood,2,1.0070486761867852
+Richmond Hill,neighborhood,3,1.0489088661005934
+Richmond Hill,neighborhood,4,0.9789175325384821
+Richmond Hill,neighborhood,5,0.9919840720519731
+Richmond Hill,neighborhood,6,0.9896565798911047
+Richmond Hill,neighborhood,7,0.9901242914411345
+Richmond Hill,neighborhood,8,0.9842648053774049
+Richmond Hill,neighborhood,9,0.9882703466847759
+Richmond Hill,neighborhood,10,0.9867740852713746
+Richmond Hill,neighborhood,11,1.0171513938628793
+Richmond Hill,neighborhood,12,1.0007355606375623
+Ridgewood,neighborhood,1,0.9623828944539198
+Ridgewood,neighborhood,2,1.0023085816162378
+Ridgewood,neighborhood,3,1.0054402812300747
+Ridgewood,neighborhood,4,1.0084056958251395
+Ridgewood,neighborhood,5,1.015961169128044
+Ridgewood,neighborhood,6,1.0203981442256296
+Ridgewood,neighborhood,7,1.0258512402185513
+Ridgewood,neighborhood,8,1.019604191862641
+Ridgewood,neighborhood,9,0.9661647966618881
+Ridgewood,neighborhood,10,1.0058773651352897
+Ridgewood,neighborhood,11,0.9925923989423444
+Ridgewood,neighborhood,12,0.9795753092189597
+Riverdale,neighborhood,1,0.9725937443022826
+Riverdale,neighborhood,2,0.9786442510400625
+Riverdale,neighborhood,3,0.9867548916329213
+Riverdale,neighborhood,4,0.9913097201705875
+Riverdale,neighborhood,5,0.9898540204411053
+Riverdale,neighborhood,6,1.0120436186974635
+Riverdale,neighborhood,7,1.0275290795642833
+Riverdale,neighborhood,8,1.038548843760076
+Riverdale,neighborhood,9,1.0400071963816875
+Riverdale,neighborhood,10,1.0046471450836625
+Riverdale,neighborhood,11,0.9985556694947975
+Riverdale,neighborhood,12,0.986098132025502
+Rockaway All,neighborhood,1,0.9418048680452683
+Rockaway All,neighborhood,2,0.9926686458086613
+Rockaway All,neighborhood,3,0.9928121922011338
+Rockaway All,neighborhood,4,1.0145688268635549
+Rockaway All,neighborhood,5,1.0273085852025394
+Rockaway All,neighborhood,6,1.0229487333033493
+Rockaway All,neighborhood,7,1.0027986877237225
+Rockaway All,neighborhood,8,1.0213048889102827
+Rockaway All,neighborhood,9,1.0165414731311417
+Rockaway All,neighborhood,10,0.9852041411197031
+Rockaway All,neighborhood,11,1.0053794443826674
+Rockaway All,neighborhood,12,0.962193093980154
+Roosevelt Island,neighborhood,1,0.9711157309683014
+Roosevelt Island,neighborhood,2,0.983727631002836
+Roosevelt Island,neighborhood,3,0.9824310292205947
+Roosevelt Island,neighborhood,4,0.9951444196216318
+Roosevelt Island,neighborhood,5,1.0183657703810132
+Roosevelt Island,neighborhood,6,1.0215279482692217
+Roosevelt Island,neighborhood,7,1.0317971469721219
+Roosevelt Island,neighborhood,8,1.0364004441629107
+Roosevelt Island,neighborhood,9,1.0063575574276562
+Roosevelt Island,neighborhood,10,1.0006444440223483
+Roosevelt Island,neighborhood,11,0.9888761553195835
+Roosevelt Island,neighborhood,12,0.9883481712075243
+Rosedale,neighborhood,1,1.0376281877684452
+Rosedale,neighborhood,2,0.9463606917406825
+Rosedale,neighborhood,3,1.0278767947894953
+Rosedale,neighborhood,4,1.0003849614403515
+Rosedale,neighborhood,5,1.0150520547687938
+Rosedale,neighborhood,6,0.9951620170647211
+Rosedale,neighborhood,7,1.0811849784046454
+Rosedale,neighborhood,8,1.0069268459207739
+Rosedale,neighborhood,9,0.9978750341018131
+Rosedale,neighborhood,10,0.9563220465148355
+Rosedale,neighborhood,11,1.0166059289370268
+Rosedale,neighborhood,12,1.0128123747795377
+Schuylerville,neighborhood,1,0.8542516680338058
+Schuylerville,neighborhood,2,1.0005526718203739
+Schuylerville,neighborhood,3,0.9417974018558639
+Schuylerville,neighborhood,4,0.9942990904541518
+Schuylerville,neighborhood,5,0.8810860340914902
+Schuylerville,neighborhood,6,0.9032948651579013
+Schuylerville,neighborhood,7,1.5448310860365226
+Schuylerville,neighborhood,8,1.0010311114993848
+Schuylerville,neighborhood,9,1.0287142421647608
+Schuylerville,neighborhood,10,1.0162513376476419
+Schuylerville,neighborhood,11,0.8879831338490211
+Schuylerville,neighborhood,12,0.962129389387285
+Seagate,neighborhood,1,1.1956078022377075
+Seagate,neighborhood,2,1.3146265157086008
+Seagate,neighborhood,3,1.0259870193945375
+Seagate,neighborhood,4,0.9562746573886696
+Seagate,neighborhood,5,0.8644022835171108
+Seagate,neighborhood,6,0.8621213771747124
+Seagate,neighborhood,7,0.912380968748302
+Seagate,neighborhood,8,0.9659465452848943
+Seagate,neighborhood,9,0.969443941069219
+Seagate,neighborhood,10,1.0931743953679132
+Seagate,neighborhood,11,0.9813024824377136
+Seagate,neighborhood,12,1.0214036155414332
+Sheepshead Bay,neighborhood,1,1.0298605444152589
+Sheepshead Bay,neighborhood,2,0.9981083017378162
+Sheepshead Bay,neighborhood,3,0.9851559167320644
+Sheepshead Bay,neighborhood,4,0.9957508706921072
+Sheepshead Bay,neighborhood,5,0.9945968858057656
+Sheepshead Bay,neighborhood,6,0.9757883144669894
+Sheepshead Bay,neighborhood,7,0.977162154628436
+Sheepshead Bay,neighborhood,8,1.0076203067294842
+Sheepshead Bay,neighborhood,9,1.0112604917022696
+Sheepshead Bay,neighborhood,10,0.9779532124786635
+Sheepshead Bay,neighborhood,11,1.028284935101895
+Sheepshead Bay,neighborhood,12,1.0344194251605119
+Soho,neighborhood,1,1.0350131869602137
+Soho,neighborhood,2,0.9833978639257249
+Soho,neighborhood,3,0.9928267682359074
+Soho,neighborhood,4,0.9998434817735344
+Soho,neighborhood,5,0.9637565242923921
+Soho,neighborhood,6,0.9067110964890834
+Soho,neighborhood,7,0.8869980194284461
+Soho,neighborhood,8,0.9125796713751763
+Soho,neighborhood,9,1.0222051636122058
+Soho,neighborhood,10,1.0970539188956812
+Soho,neighborhood,11,1.1160456467079565
+Soho,neighborhood,12,1.1080670148381022
+Soundview,neighborhood,1,1.0235379363679586
+Soundview,neighborhood,2,1.0178986739872153
+Soundview,neighborhood,3,1.042076937809616
+Soundview,neighborhood,4,1.0172877631903474
+Soundview,neighborhood,5,1.0493285626035649
+Soundview,neighborhood,6,0.9806090669007989
+Soundview,neighborhood,7,0.9801876785892254
+Soundview,neighborhood,8,0.9803096624303896
+Soundview,neighborhood,9,1.028104156398985
+Soundview,neighborhood,10,0.9786315278784692
+Soundview,neighborhood,11,0.9492957869220412
+Soundview,neighborhood,12,0.9890247270490967
+South Jamaica,neighborhood,1,0.9129391373545838
+South Jamaica,neighborhood,2,0.9689942570867109
+South Jamaica,neighborhood,3,1.078859566035419
+South Jamaica,neighborhood,4,1.0997467569869719
+South Jamaica,neighborhood,5,1.0956705690376796
+South Jamaica,neighborhood,6,1.0511321415187955
+South Jamaica,neighborhood,7,1.0385249339206202
+South Jamaica,neighborhood,8,1.173354189020902
+South Jamaica,neighborhood,9,0.9769932850601176
+South Jamaica,neighborhood,10,0.8487066686307686
+South Jamaica,neighborhood,11,0.8901443741824416
+South Jamaica,neighborhood,12,0.9435359899193386
+South Ozone Park,neighborhood,1,0.9163535250790688
+South Ozone Park,neighborhood,2,0.9126066848204201
+South Ozone Park,neighborhood,3,0.909075371620208
+South Ozone Park,neighborhood,4,0.9996111039888813
+South Ozone Park,neighborhood,5,1.06594761764906
+South Ozone Park,neighborhood,6,1.0263576038645585
+South Ozone Park,neighborhood,7,1.0479039843010909
+South Ozone Park,neighborhood,8,0.9662131069411932
+South Ozone Park,neighborhood,9,1.037371822350428
+South Ozone Park,neighborhood,10,1.1208333677566813
+South Ozone Park,neighborhood,11,1.0445815381827683
+South Ozone Park,neighborhood,12,0.9719360908901976
+South Richmond Hill,neighborhood,1,0.959480913501357
+South Richmond Hill,neighborhood,2,0.9408139265432582
+South Richmond Hill,neighborhood,3,0.9965222629868749
+South Richmond Hill,neighborhood,4,1.0976236709078087
+South Richmond Hill,neighborhood,5,1.0190841011520877
+South Richmond Hill,neighborhood,6,0.9875832274256238
+South Richmond Hill,neighborhood,7,1.0198889139770215
+South Richmond Hill,neighborhood,8,1.0387690313131492
+South Richmond Hill,neighborhood,9,1.0093545341225647
+South Richmond Hill,neighborhood,10,1.0126328957913056
+South Richmond Hill,neighborhood,11,0.9344355454930032
+South Richmond Hill,neighborhood,12,0.9925999946499624
+Springfield Gardens,neighborhood,1,1.0270046470303822
+Springfield Gardens,neighborhood,2,0.981509875807087
+Springfield Gardens,neighborhood,3,1.0224996348352964
+Springfield Gardens,neighborhood,4,1.010291811522993
+Springfield Gardens,neighborhood,5,1.0094359604035585
+Springfield Gardens,neighborhood,6,0.9946354111874027
+Springfield Gardens,neighborhood,7,0.9876196545829939
+Springfield Gardens,neighborhood,8,1.0466918710705262
+Springfield Gardens,neighborhood,9,0.9757787771531277
+Springfield Gardens,neighborhood,10,0.8803849524686828
+Springfield Gardens,neighborhood,11,1.0274896703482839
+Springfield Gardens,neighborhood,12,1.0542830803432335
+St. Albans,neighborhood,1,1.0358542338210281
+St. Albans,neighborhood,2,1.0685862106238404
+St. Albans,neighborhood,3,0.9716274185637154
+St. Albans,neighborhood,4,0.9858781904429772
+St. Albans,neighborhood,5,0.8886824051118072
+St. Albans,neighborhood,6,0.9443590710183908
+St. Albans,neighborhood,7,1.0569336630317516
+St. Albans,neighborhood,8,0.9773108817031808
+St. Albans,neighborhood,9,0.9735825343622503
+St. Albans,neighborhood,10,1.0358188788240557
+St. Albans,neighborhood,11,1.023310147709482
+St. Albans,neighborhood,12,1.0623645790188858
+Staten Island,borough,1,1.0032197242228076
+Staten Island,borough,2,0.993431900223383
+Staten Island,borough,3,1.0468221239048625
+Staten Island,borough,4,1.0062263953747945
+Staten Island,borough,5,0.9758903816515428
+Staten Island,borough,6,0.9615558009164472
+Staten Island,borough,7,1.0064625996359964
+Staten Island,borough,8,0.9774716181313347
+Staten Island,borough,9,1.0026570139580262
+Staten Island,borough,10,0.9607885503113851
+Staten Island,borough,11,1.0161552653378993
+Staten Island,borough,12,1.0587802166426212
+Stuyvesant Town/PCV,neighborhood,1,1.0105384394356012
+Stuyvesant Town/PCV,neighborhood,2,0.9815695714127896
+Stuyvesant Town/PCV,neighborhood,3,0.9919803778004188
+Stuyvesant Town/PCV,neighborhood,4,1.0102867928201211
+Stuyvesant Town/PCV,neighborhood,5,1.008970395555005
+Stuyvesant Town/PCV,neighborhood,6,0.9915910398652547
+Stuyvesant Town/PCV,neighborhood,7,1.0280904730086442
+Stuyvesant Town/PCV,neighborhood,8,1.0341251192901528
+Stuyvesant Town/PCV,neighborhood,9,0.9757205319512348
+Stuyvesant Town/PCV,neighborhood,10,1.0114226369342354
+Stuyvesant Town/PCV,neighborhood,11,1.00244593367742
+Stuyvesant Town/PCV,neighborhood,12,0.9860592194495916
+Sunnyside,neighborhood,1,0.9843771779370499
+Sunnyside,neighborhood,2,0.9907217305023737
+Sunnyside,neighborhood,3,0.9891509189193911
+Sunnyside,neighborhood,4,0.990652709662263
+Sunnyside,neighborhood,5,1.0095547510500475
+Sunnyside,neighborhood,6,1.012010665490116
+Sunnyside,neighborhood,7,1.013490899270153
+Sunnyside,neighborhood,8,1.0227304523094856
+Sunnyside,neighborhood,9,1.007846877458613
+Sunnyside,neighborhood,10,1.0026568181900715
+Sunnyside,neighborhood,11,0.9905517920917486
+Sunnyside,neighborhood,12,0.9994525044267187
+Sunset Park,neighborhood,1,0.9629497949746828
+Sunset Park,neighborhood,2,0.9745666962766841
+Sunset Park,neighborhood,3,1.0047286062679701
+Sunset Park,neighborhood,4,0.985366503620555
+Sunset Park,neighborhood,5,1.028412750037442
+Sunset Park,neighborhood,6,1.0304883890715482
+Sunset Park,neighborhood,7,1.0321882312635908
+Sunset Park,neighborhood,8,1.0203033964572559
+Sunset Park,neighborhood,9,1.0054585433007381
+Sunset Park,neighborhood,10,1.012762861697294
+Sunset Park,neighborhood,11,0.9827343012645502
+Sunset Park,neighborhood,12,0.9827987200917061
+Throgs Neck,neighborhood,1,0.9265049600568854
+Throgs Neck,neighborhood,2,0.9079877069295619
+Throgs Neck,neighborhood,3,0.9488693692341692
+Throgs Neck,neighborhood,4,0.9743623235177938
+Throgs Neck,neighborhood,5,0.9682320109249724
+Throgs Neck,neighborhood,6,1.0499451357749863
+Throgs Neck,neighborhood,7,1.105938169821931
+Throgs Neck,neighborhood,8,0.985788920950203
+Throgs Neck,neighborhood,9,1.0218863725066993
+Throgs Neck,neighborhood,10,1.0536695942473653
+Throgs Neck,neighborhood,11,1.0799636285582037
+Throgs Neck,neighborhood,12,0.9885893464845471
+Tremont,neighborhood,1,0.9953243267109103
+Tremont,neighborhood,2,0.9784383153315609
+Tremont,neighborhood,3,0.9571286940417905
+Tremont,neighborhood,4,0.9819383326414272
+Tremont,neighborhood,5,1.004463949159481
+Tremont,neighborhood,6,1.0134123618318986
+Tremont,neighborhood,7,1.0565976010593048
+Tremont,neighborhood,8,1.0499683166184899
+Tremont,neighborhood,9,1.019527078680734
+Tremont,neighborhood,10,1.0242724652354906
+Tremont,neighborhood,11,0.9995841688374667
+Tremont,neighborhood,12,0.9477840723276031
+Tribeca,neighborhood,1,0.9825848712807054
+Tribeca,neighborhood,2,0.9662145323583092
+Tribeca,neighborhood,3,0.9408536236940321
+Tribeca,neighborhood,4,0.9442506112043549
+Tribeca,neighborhood,5,0.9985728961587552
+Tribeca,neighborhood,6,1.045571694822673
+Tribeca,neighborhood,7,1.0651476651948952
+Tribeca,neighborhood,8,1.0050734353970796
+Tribeca,neighborhood,9,1.0230290959920387
+Tribeca,neighborhood,10,0.9989637939872535
+Tribeca,neighborhood,11,1.004936409552426
+Tribeca,neighborhood,12,0.9957691148161956
+University Heights,neighborhood,1,1.006240256899477
+University Heights,neighborhood,2,0.9801197124953122
+University Heights,neighborhood,3,0.992505014229023
+University Heights,neighborhood,4,0.9845861774248088
+University Heights,neighborhood,5,1.0050412994081104
+University Heights,neighborhood,6,1.0166035641149294
+University Heights,neighborhood,7,1.0408554363290008
+University Heights,neighborhood,8,1.0273204784986687
+University Heights,neighborhood,9,1.0014571524044287
+University Heights,neighborhood,10,0.9981134528234595
+University Heights,neighborhood,11,0.984441507207819
+University Heights,neighborhood,12,0.9729555806144169
+Upper East Side,neighborhood,1,1.00172921567015
+Upper East Side,neighborhood,2,1.0070008562603314
+Upper East Side,neighborhood,3,0.994365809648362
+Upper East Side,neighborhood,4,0.9888489446896018
+Upper East Side,neighborhood,5,0.9944260282639806
+Upper East Side,neighborhood,6,0.9964873044900794
+Upper East Side,neighborhood,7,0.9956185641738158
+Upper East Side,neighborhood,8,0.9946755585594467
+Upper East Side,neighborhood,9,1.0123557778577281
+Upper East Side,neighborhood,10,1.004394154710423
+Upper East Side,neighborhood,11,1.008594214231569
+Upper East Side,neighborhood,12,1.0095339176468077
+Upper West Side,neighborhood,1,0.9969699641444217
+Upper West Side,neighborhood,2,0.9898206951694754
+Upper West Side,neighborhood,3,0.9856933608326501
+Upper West Side,neighborhood,4,0.9891887991198645
+Upper West Side,neighborhood,5,0.9926914910174434
+Upper West Side,neighborhood,6,0.9949905674366734
+Upper West Side,neighborhood,7,0.9974783373617037
+Upper West Side,neighborhood,8,1.006148114336828
+Upper West Side,neighborhood,9,1.0227629574028718
+Upper West Side,neighborhood,10,1.0199795626370778
+Upper West Side,neighborhood,11,1.0089281747438843
+Upper West Side,neighborhood,12,1.0069019616128516
+Utopia,neighborhood,1,0.9914342675433284
+Utopia,neighborhood,2,1.0098423409021178
+Utopia,neighborhood,3,1.0120151935000075
+Utopia,neighborhood,4,0.9958456211850758
+Utopia,neighborhood,5,1.0282947721200866
+Utopia,neighborhood,6,0.9143175256685744
+Utopia,neighborhood,7,0.9719495055993314
+Utopia,neighborhood,8,0.988250323990658
+Utopia,neighborhood,9,0.9935526469373539
+Utopia,neighborhood,10,1.0575289687818612
+Utopia,neighborhood,11,1.0076589885970793
+Utopia,neighborhood,12,1.0036612087035097
+Van Nest,neighborhood,1,0.9793318997643804
+Van Nest,neighborhood,2,1.0575626099242572
+Van Nest,neighborhood,3,1.0523159417920773
+Van Nest,neighborhood,4,1.0520973750796279
+Van Nest,neighborhood,5,1.111640723775206
+Van Nest,neighborhood,6,1.0598536868038844
+Van Nest,neighborhood,7,0.9720813762224791
+Van Nest,neighborhood,8,1.1037118688158951
+Van Nest,neighborhood,9,0.9148235651374212
+Van Nest,neighborhood,10,0.9195112888728507
+Van Nest,neighborhood,11,0.9070343469755843
+Van Nest,neighborhood,12,0.9263369899372648
+Wakefield,neighborhood,1,0.9739792531860902
+Wakefield,neighborhood,2,0.9857173230925692
+Wakefield,neighborhood,3,0.9743618716985203
+Wakefield,neighborhood,4,0.9685368396055691
+Wakefield,neighborhood,5,1.0166055968217687
+Wakefield,neighborhood,6,1.0635809914281527
+Wakefield,neighborhood,7,1.0679961687014685
+Wakefield,neighborhood,8,1.002302020874236
+Wakefield,neighborhood,9,0.9942225194773384
+Wakefield,neighborhood,10,0.9899624211692005
+Wakefield,neighborhood,11,0.9763053121123324
+Wakefield,neighborhood,12,0.9946385448576915
+Washington Heights,neighborhood,1,0.9917861822034381
+Washington Heights,neighborhood,2,0.9905570237906975
+Washington Heights,neighborhood,3,0.9940419320248909
+Washington Heights,neighborhood,4,0.9953425313239606
+Washington Heights,neighborhood,5,1.002323958726618
+Washington Heights,neighborhood,6,1.013443368597522
+Washington Heights,neighborhood,7,1.0167645505668876
+Washington Heights,neighborhood,8,1.0191651776810322
+Washington Heights,neighborhood,9,1.0067777416000783
+Washington Heights,neighborhood,10,1.0011813981121642
+Washington Heights,neighborhood,11,0.9917831146865326
+Washington Heights,neighborhood,12,0.995462666290605
+West Harlem,neighborhood,1,0.9528139407864701
+West Harlem,neighborhood,2,0.9794305766921357
+West Harlem,neighborhood,3,0.9918929885133978
+West Harlem,neighborhood,4,1.0221048977993974
+West Harlem,neighborhood,5,1.0217046748367475
+West Harlem,neighborhood,6,1.0241732753067616
+West Harlem,neighborhood,7,1.050676017399039
+West Harlem,neighborhood,8,1.0448257294029344
+West Harlem,neighborhood,9,0.9956818987966713
+West Harlem,neighborhood,10,0.993888356296652
+West Harlem,neighborhood,11,0.9692320574862789
+West Harlem,neighborhood,12,0.9673018322948121
+West Village,neighborhood,1,0.9963159663444101
+West Village,neighborhood,2,0.9970305672716897
+West Village,neighborhood,3,0.9870219694340802
+West Village,neighborhood,4,1.0053344005351126
+West Village,neighborhood,5,1.0146146604488495
+West Village,neighborhood,6,1.0111114065258135
+West Village,neighborhood,7,1.0087982458502085
+West Village,neighborhood,8,0.9980302639434322
+West Village,neighborhood,9,1.0017597369001534
+West Village,neighborhood,10,1.0005403613737516
+West Village,neighborhood,11,0.9903732865445773
+West Village,neighborhood,12,0.9957629839451635
+Westchester Village,neighborhood,1,1.0475077796333208
+Westchester Village,neighborhood,2,1.0137685503937033
+Westchester Village,neighborhood,3,1.0279277234331083
+Westchester Village,neighborhood,4,0.9897934374585269
+Westchester Village,neighborhood,5,1.0435492801066577
+Westchester Village,neighborhood,6,0.9409273388104363
+Westchester Village,neighborhood,7,0.9835946949809417
+Westchester Village,neighborhood,8,0.9734335377112242
+Westchester Village,neighborhood,9,0.9344360736136704
+Westchester Village,neighborhood,10,0.9928363260780161
+Westchester Village,neighborhood,11,1.0625062606112086
+Westchester Village,neighborhood,12,0.9855157952642629
+Whitestone,neighborhood,1,0.9853252828025878
+Whitestone,neighborhood,2,0.9692294442729973
+Whitestone,neighborhood,3,0.9731078085413428
+Whitestone,neighborhood,4,1.020682415934793
+Whitestone,neighborhood,5,1.105105511172494
+Whitestone,neighborhood,6,0.9746973356379584
+Whitestone,neighborhood,7,0.9810640389335943
+Whitestone,neighborhood,8,1.0363654803994482
+Whitestone,neighborhood,9,0.976069967944695
+Whitestone,neighborhood,10,0.9974110556984219
+Whitestone,neighborhood,11,1.0081698882905847
+Whitestone,neighborhood,12,0.990512135291398
+Williamsbridge,neighborhood,1,1.0199940304964625
+Williamsbridge,neighborhood,2,1.0527489107345709
+Williamsbridge,neighborhood,3,1.0172619294006853
+Williamsbridge,neighborhood,4,0.9849618106126344
+Williamsbridge,neighborhood,5,0.9670056434623108
+Williamsbridge,neighborhood,6,1.005905724518704
+Williamsbridge,neighborhood,7,1.0163414034658946
+Williamsbridge,neighborhood,8,0.9399721205724262
+Williamsbridge,neighborhood,9,0.930972194134044
+Williamsbridge,neighborhood,10,1.011795007047102
+Williamsbridge,neighborhood,11,1.0234041515969876
+Williamsbridge,neighborhood,12,1.0360188119024991
+Williamsburg,neighborhood,1,0.983243108423769
+Williamsburg,neighborhood,2,0.981046784157089
+Williamsburg,neighborhood,3,0.97849563097841
+Williamsburg,neighborhood,4,0.992633487614798
+Williamsburg,neighborhood,5,1.004957566843483
+Williamsburg,neighborhood,6,1.018873664586994
+Williamsburg,neighborhood,7,1.027579984482499
+Williamsburg,neighborhood,8,1.018136220696798
+Williamsburg,neighborhood,9,1.0228151746711929
+Williamsburg,neighborhood,10,1.009770772100323
+Williamsburg,neighborhood,11,0.9938604958429951
+Williamsburg,neighborhood,12,0.9829108165939934
+Windsor Terrace,neighborhood,1,0.977248092668864
+Windsor Terrace,neighborhood,2,0.9822491248230953
+Windsor Terrace,neighborhood,3,0.9892591918828174
+Windsor Terrace,neighborhood,4,1.0181621301926154
+Windsor Terrace,neighborhood,5,0.9990720654961034
+Windsor Terrace,neighborhood,6,1.024276274938673
+Windsor Terrace,neighborhood,7,1.025266820202342
+Windsor Terrace,neighborhood,8,1.0148432987487588
+Windsor Terrace,neighborhood,9,1.029941292097109
+Windsor Terrace,neighborhood,10,1.0058283014699594
+Windsor Terrace,neighborhood,11,0.9873821220621655
+Windsor Terrace,neighborhood,12,0.9788883811923437
+Woodhaven,neighborhood,1,0.9505800290567561
+Woodhaven,neighborhood,2,0.946840600713621
+Woodhaven,neighborhood,3,0.9371842089965656
+Woodhaven,neighborhood,4,0.9559078404736662
+Woodhaven,neighborhood,5,0.9985539167954748
+Woodhaven,neighborhood,6,0.9081726833419559
+Woodhaven,neighborhood,7,0.9335539116616863
+Woodhaven,neighborhood,8,0.9325376137583666
+Woodhaven,neighborhood,9,1.2594635983193203
+Woodhaven,neighborhood,10,1.2396463099416366
+Woodhaven,neighborhood,11,0.9518114498704003
+Woodhaven,neighborhood,12,0.9551170470083694
+Woodlawn,neighborhood,1,0.956404166727986
+Woodlawn,neighborhood,2,1.016931855746719
+Woodlawn,neighborhood,3,0.9317241013054335
+Woodlawn,neighborhood,4,0.9654575544198298
+Woodlawn,neighborhood,5,0.964093790062699
+Woodlawn,neighborhood,6,1.0485289453465474
+Woodlawn,neighborhood,7,1.0228871278904748
+Woodlawn,neighborhood,8,1.0382602405344743
+Woodlawn,neighborhood,9,1.0588944344598046
+Woodlawn,neighborhood,10,1.0166118231411565
+Woodlawn,neighborhood,11,0.9711148999666813
+Woodlawn,neighborhood,12,0.9846437735780337
+Woodside,neighborhood,1,0.9822396201572074
+Woodside,neighborhood,2,0.9913502377056139
+Woodside,neighborhood,3,0.9966300529041042
+Woodside,neighborhood,4,0.9854958162035975
+Woodside,neighborhood,5,0.9750712497060955
+Woodside,neighborhood,6,1.011818021717327
+Woodside,neighborhood,7,1.0200952018555063
+Woodside,neighborhood,8,1.0314430170885325
+Woodside,neighborhood,9,1.0261683102880417
+Woodside,neighborhood,10,1.0063594215737632
+Woodside,neighborhood,11,0.9925454215894559
+Woodside,neighborhood,12,1.0007161178072743
+Woodstock,neighborhood,1,0.984293409489028
+Woodstock,neighborhood,2,0.9786805103362616
+Woodstock,neighborhood,3,1.0210556004711353
+Woodstock,neighborhood,4,1.039077404609143
+Woodstock,neighborhood,5,0.9946328859090237
+Woodstock,neighborhood,6,1.0047691703237123
+Woodstock,neighborhood,7,0.978132444244244
+Woodstock,neighborhood,8,0.9595098981526259
+Woodstock,neighborhood,9,0.9800878412880005
+Woodstock,neighborhood,10,1.0064234813402608
+Woodstock,neighborhood,11,1.0026824583196998
+Woodstock,neighborhood,12,1.0101431806569052
