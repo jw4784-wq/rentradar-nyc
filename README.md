@@ -6,7 +6,7 @@ complaint or a hazardous (Class C) violation next winter, when is rent cheapest 
 what does it all mean, written up in plain English by a local open-source LLM.
 
 Big Data Analytics final project, Columbia University, Fall 2026.
-Team: [Name A], [Name B], [Name C].
+Team: Jianing Wei, Ye Mou.
 
 ![App screenshot](figures/app_demo.png)
 
